@@ -1,0 +1,29 @@
+{
+  "name": "Euro Rail Notes",
+  "initials": "ER",
+  "title": "Euro Rail Notes — rail passes, reservations and train travel in Europe",
+  "tagline": "How Europe's trains are actually priced, from the pass conditions to the per-day maths.",
+  "description": "Practical notes on train travel in Europe: the 33-country Global Pass, travel-day arithmetic, seat reservations and what a rail trip really costs.",
+  "author": "Euro Rail Notes",
+  "email": "frise4u@gmail.com",
+  "domain": "eurorailnotes.com",
+  "logo_text": "Euro Rail Notes",
+  "eyebrow": "Train travel, worked out",
+  "headline": "Europe by rail, costed before you buy the pass.",
+  "subheadline": "Pass conditions, reservation rules and the cost-per-travel-day arithmetic that tells you whether a pass or a plain ticket is cheaper.",
+  "footer_note": "Euro Rail Notes is an independent guide. We are not a rail operator, a pass issuer or a ticket agent, and prices change — check the seller before you buy.",
+  "disclosure_short": "Some links on this site may earn a commission. It does not change the price you pay, and it does not decide what we recommend. See the affiliate disclosure.",
+  "colors": {
+    "accent": "#7a2231",
+    "accent_2": "#1d6f68",
+    "paper": "#fffdfa",
+    "surface": "#f7f1ea",
+    "ink": "#211a1b",
+    "muted": "#63575a",
+    "line": "#e8ddd2"
+  },
+  "nav_pages": [
+    {"slug": "about", "label": "About"},
+    {"slug": "contact", "label": "Contact"}
+  ]
+}
