@@ -33,7 +33,7 @@ The ticket is valid **nationwide** on:
 
 It is **not valid** on **ICE, IC or EC** long-distance trains, or on any first-class carriage. That single exclusion is what makes the ticket cheap: it buys the slow network, not the fast one. A Munich–Berlin trip on regional trains takes most of a day; on ICE it takes four hours and the ticket does not apply.
 
-It is also **personal and non-transferable**. You cannot buy one and hand it to a friend, and you should carry photo ID, because checks are routine.
+It is also **personal and non-transferable**. You cannot buy one and hand it to a friend, and you may be asked for photo ID at a check.
 
 ## The cancellation rule that decides your bill
 
@@ -78,7 +78,7 @@ The comparison that matters for long-distance travellers is with a **BahnCard 10
 
 - **Where to buy.** DB's own site, the DB Navigator app, or any participating local operator. Region-specific versions — job tickets, semester tickets, social tickets — are priced differently by Land, and a local operator sometimes sells the same ticket cheaper through an employer scheme.
 - **Children.** Family rules differ by operator rather than being set nationally; check before assuming children travel free.
-- **Bikes.** A bicycle needs its own ticket on most services; the Deutschland-Ticket does not include one.
+- **Bikes.** A bicycle generally needs its own ticket on German regional services, and the Deutschland-Ticket does not include one.
 - **Refunds.** The ticket is a subscription: cancelling by the 10th is the refund mechanism, not a claim for unused days.
 
 ## What this guide is not
