@@ -7,6 +7,7 @@
   "author": "Euro Rail Notes",
   "email": "frise4u@gmail.com",
   "domain": "eurorailnotes.com",
+  "ga4_id": "G-TLXM4D25LV",
   "logo_text": "Euro Rail Notes",
   "eyebrow": "Train travel, worked out",
   "headline": "Europe by rail, costed before you buy the pass.",
@@ -23,7 +24,13 @@
     "line": "#e8ddd2"
   },
   "nav_pages": [
-    {"slug": "about", "label": "About"},
-    {"slug": "contact", "label": "Contact"}
+    {
+      "slug": "about",
+      "label": "About"
+    },
+    {
+      "slug": "contact",
+      "label": "Contact"
+    }
   ]
 }
