@@ -84,7 +84,7 @@ It also stops at the boundary: travel beyond the Network area needs a full-price
 - **Eurostar**, on every card.
 - **Most London Underground and DLR tickets**, unless you load the discount onto a registered Oyster card (16-25, 26-30 and Senior cards allow off-peak pay-as-you-go).
 - **Anytime Day Travelcards** into London are discounted only when bought as part of a journey from outside Zones 1–9, and carry a **£23.60 minimum fare** — so the discount is worth nothing on a cheap travelcard.
-- **First Class** on most cards, except Advance tickets where the card includes them.
+- **First Class** fares, which differ by card: some include First Class Advance only, others also include First Class Anytime and Off-Peak.
 
 ## Three worked examples
 

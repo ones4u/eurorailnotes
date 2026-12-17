@@ -67,7 +67,7 @@ So a €21.99 Sparpreis becomes **€16.49** with either card, while the BahnCar
 
 ## Where the train binding actually bites
 
-"Sparpreis is train-bound" is true with one exception that matters for anyone connecting: **local trains** (RE, RB, S-Bahn) included in the booking are not train-bound, so you can take an earlier or later regional service to the station where the ICE leg starts. The catch is the deadline: with a Sparpreis the journey has to be finished by **10:00 the following day**.
+"Sparpreis is train-bound" is true with one exception that matters for anyone connecting: **local trains** (RE, RB, S-Bahn) included in the booking are not train-bound, so you can take an earlier or later regional service to the station where the ICE leg starts. The catch is the deadline: where a booking includes a local leg, the whole journey has to be finished by **10:00 the following day**.
 
 The Flexpreis is looser still. On a route over **100 km** you may interrupt the journey and continue the next day, as long as the origin and destination stay the same; under 100 km the ticket is valid for the travel day only.
 
