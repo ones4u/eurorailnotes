@@ -40,7 +40,7 @@ The Elizabeth line takes about **27–28 minutes** to Paddington, serves all thr
 
 There is **no off-peak fare** on these journeys: peak fares apply all day in Zone 1, a change made in September 2022. The fare does count towards the **£16.30 adult daily cap** for Zones 1–6.
 
-**The decision:** for one person going to Paddington, the Express is £11.40 more for 12–13 minutes saved. For two people on a return trip, the gap is £52 against £29.20 — £22.80 for about 25 minutes. The Express wins only if you booked the £10 Advance, or if the time genuinely costs more than that.
+**The decision:** for one person going to Paddington, the Express is £11.40 more for 12–13 minutes saved. For one person making a return trip it is £52 against £29.20 — £22.80 for about 25 minutes. For two adults out and back it is £90 using Express return tickets (£104 as four singles) against £58.40 on the Elizabeth line, a gap of £31.60. The Express wins only if you booked the £10 Advance, or if the time genuinely costs more than that.
 
 ## Paris CDG: one flat €14 ticket, and a €2.05 bus
 
@@ -114,7 +114,7 @@ Cost per minute of journey time, which is a crude measure but a revealing one:
 ## What to decide before you land
 
 1. **Which station do you actually want?** At Heathrow and Rome, the faster train goes to a specific station and the slower one goes somewhere else. Choosing the wrong one buys a taxi at the end.
-2. **Are you travelling alone or in a group?** Every fare here is per passenger, so the Express's time saving is multiplied by the number of people paying for it. Two adults going to Paddington and back pay £52 on the Express against £29.20 on the Elizabeth line.
+2. **Are you travelling alone or in a group?** Every fare here is per passenger, so the Express's time saving is multiplied by the number of people paying for it. Two adults out and back to Paddington pay £90 on the Express with return tickets, against £58.40 on the Elizabeth line.
 3. **Buy ahead if the operator discounts it.** Heathrow Express at 30 days is £10; the Leonardo Express carnet cuts €14 to €11.50. Both require committing to a service or a bulk purchase in advance.
 4. **Check the ticket medium.** Paris charges €14 for a ticket that will not load onto a card already holding metro tickets; the Netherlands charges €1.60 for buying paper at a machine; Rome will not take a Metrebus pass at all.
 
