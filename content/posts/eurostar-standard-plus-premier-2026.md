@@ -1,12 +1,12 @@
 ---
 title: "Eurostar Standard vs Plus vs Premier in December 2026: £39, £70 and £245 on the same train — what the two upgrades actually buy"
-description: Eurostar's three classes are now Standard, Plus and Premier on every route. The fare gaps are £31 and then between £139 and £175 to Paris and back. Here is what each one includes, what the £25 refund fee really means on a £39 ticket, and who should pay for the upgrade.
+description: Eurostar's three classes are now Standard, Plus and Premier on every route. The fare gaps are £31 to Plus, then £139 to £175 to Premier depending on the destination. Here is what each one includes, what the £25 refund fee really means on a £39 ticket, and who should pay for the upgrade.
 slug: eurostar-standard-plus-premier-2026
 date: 2026-12-18
 tags: eurostar, train classes, fares, europe rail
 ---
 
-On the same London–Paris train, on the same day, Eurostar sells seats **from £39, from £70 and from £245**. The train is identical. The journey time is identical. What changes is a seat's width, a meal, a lounge, a bag, and — the part people underestimate — the terms on which you can change your mind.
+On the London–Paris route, Eurostar's published fares start at **£39, £70 and £245** depending on class. The train is the same. The journey time is the same. What changes is a seat's width, a meal, a lounge, a bag, and — the part people underestimate — the terms on which you can change your mind.
 
 Eurostar renamed its classes: **Standard, Standard Premier and Business Premier** on cross-Channel routes became **Standard, Plus and Premier**, and on routes between France, Belgium, the Netherlands and Germany, **Comfort and Premium** became **Plus and Premier**. This guide sets out what each class includes, the published fare gaps, and the arithmetic of whether the upgrade pays. Figures are from Eurostar's own fares, fees and travel-class pages, checked on **18 December 2026**.
 
