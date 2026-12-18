@@ -66,7 +66,7 @@ The structural point survives the dating: **an £11 fee on a £70 long-distance 
 
 The ticket is the same product, and at least one operator is explicit that the channel does not change the price. Deutsche Bahn's own FAQ says the surcharge for staffed sales was abolished and that **Sparpreis tickets cost the same on the internet, at a ticket machine and in a DB travel centre**; only travel agencies holding a DB licence add a service surcharge.
 
-For British domestic travel the same logic applies in reverse: the fee on a Trainline booking is Trainline's own charge, not part of the fare — which is why the same £67.50 ticket costs £67.50 on an operator's site and £70.29 on Trainline's.
+For British domestic travel the same logic applies in reverse: the fee on a Trainline booking is Trainline's own charge, not part of the fare — which is why the fare itself stays £67.50 at every retailer while the total does not: £70.29 at Trainline's cap, £67.50 where no fee is added.
 
 What you give up by going direct is real but narrow: no cross-operator comparison in one screen, usually one country per website, and sometimes a site that only sells its own trains. What you keep is the full range of fares — including the cheapest allocations — and a refund process handled by the company that runs the train.
 
