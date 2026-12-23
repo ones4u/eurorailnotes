@@ -21,7 +21,7 @@ Everything below was checked on **23 December 2026** against the official genera
 | **Sat 25 September** | MARATHON EXPO | Tempelhof Airport | 9 am – 7 pm |
 | **Sat 25 September** | **GENERALI 5K** | Start Potsdamer Platz, finish Straße des 17. Juni after Brandenburg Gate | **10 am** |
 | Sat 25 September | mini-MARATHON (4.22 km), R5K Tour Final, Bambini-Läufe | Potsdamer Straße / Ebertstraße area; details tba | — |
-| **Sat 23 – Sun 26 September** | **Race bib valid as a ticket in fare zones A, B and C** | Berlin ABC | all day, with bib |
+| **Thu 23 – Sun 26 September** | **Race bib valid as a ticket in fare zones A, B and C** | Berlin ABC | all day, with bib |
 | **Sun 26 September** | **GENERALI BERLIN-MARATHON** | Start Straße des 17. Juni (Brandenburg Gate–Kleiner Stern) | First wave **08:45**, last **10:27** |
 
 - **Expo admission is free**, and the expo is at **Tempelhof Airport** (Hangar 5, entrance via the Ehrenhof).
@@ -133,7 +133,7 @@ Berlin's VBB fares rise on **1 January 2027** (see our [Berlin public transport 
 | **€37** | GENERALI 5K entry (Saturday 25 September) |
 
 - **Registration for 2027** ran through a lottery: entries from **1 October 2026 to 12 November 2026**, results announced **3 December 2026**. The 2027 ballot is closed; SCC Events does not publish acceptance rates (third-party).
-- **Time qualifiers** applied in the same window at the same price. Qualifying standards quoted by The Running Channel (2 October 2026): men 18–44 **2:45**, 45–59 **2:55**, 60+ **3:25**; women 18–44 **3:10**, 45–59 **3:30**, 60+ **4:20** — check the official site for the exact age-band wording.
+- **Time qualifiers** applied in the same window at the same price. Qualifying standards quoted by The Running Channel (2 October 2026): men born 1981–2009 **2:45**, born 1968–1982 **2:55**, born 1967 or earlier **3:25**; women born 1981–2009 **3:10**, born 1968–1982 **3:30**, born 1967 or earlier **4:20** — check the official site for the exact wording.
 - **No transfers.** A starting spot cannot be transferred to another person or another year; entries are not refundable. Pregnant runners can postpone for up to three years with a doctor's note.
 
 ## Race day: the numbers that decide your plan
