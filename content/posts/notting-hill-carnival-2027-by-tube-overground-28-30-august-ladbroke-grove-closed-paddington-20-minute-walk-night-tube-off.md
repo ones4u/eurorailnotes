@@ -68,7 +68,7 @@ Two 2026 news reports described Ladbroke Grove station as closing at 11am and La
 - **From west London:** **Shepherd's Bush** (about 20 minutes' walk) or the **Mildmay line to Kensal Rise**.
 - **To cross London without the West End crowds:** the Elizabeth line or London Overground.
 - **Step-free:** TfL recommends any bus to **Paddington**, which has step-free access to the Elizabeth line and (with ramps) several Tube lines. Shepherd's Bush Tube station is reached by stairs only on carnival days; wheelchair access to the Mildmay line is available with a manual boarding ramp.
-- **From the north-west:** the Mildmay line to Kensal Rise; from Liverpool Street, the Weaver line to Liverpool Street then the Elizabeth line is one suggested pattern from the east.
+- **From the north-west:** the Mildmay line to Kensal Rise. From east London, one suggested pattern was the Weaver line to Liverpool Street, then the Elizabeth line to Paddington.
 
 ## Buses: diverted routes and special services
 
