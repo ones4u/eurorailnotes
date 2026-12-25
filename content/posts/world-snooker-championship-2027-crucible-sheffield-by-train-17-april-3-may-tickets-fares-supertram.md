@@ -133,7 +133,7 @@ Sheffield sits on the Midland Main Line (East Midlands Railway from London), the
 
 | From | Operator | Fastest / typical time | Frequency | Cheapest Advance seen (when checked) | Notes |
 | --- | --- | --- | --- | --- | --- |
-| **London St Pancras International** | East Midlands Railway | **1h 57m** fastest; about 2h 10m typical | About 51 trains a day | **from £19.10** | Direct; a Super Off-Peak Single was £97.70 and an Anytime Single £128.10 on National Rail when checked |
+| **London St Pancras International** | East Midlands Railway | **1h 57m** fastest; average 2h 21m | About 51 trains a day | **from £19.10** | Direct; a Super Off-Peak Single was £97.70 and an Anytime Single £128.10 on National Rail when checked |
 | **Manchester Piccadilly** | TransPennine Express, East Midlands Railway, Northern | **48–49 minutes** | 72 trains a day | **from £3.80** (Trainline) / £7.60 (Northern) | Direct; about 1h 14m average |
 | **Leeds** | CrossCountry, Northern | **39–47 minutes** | About 140 trains a day | **from £2.50** (Trainline) / £5.00 (Northern "Yorkshire Flyer") | Northern's hourly Yorkshire Flyer calls at Wakefield Westgate and averages 47 minutes |
 | **Birmingham New Street** | CrossCountry | **59 minutes** | 35 trains a day | **from £11.10** | Direct; about 1h 25m average |

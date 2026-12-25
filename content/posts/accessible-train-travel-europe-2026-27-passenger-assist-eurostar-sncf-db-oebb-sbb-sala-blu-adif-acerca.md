@@ -42,6 +42,7 @@ Two official discrepancies to know about:
 
 - **ÖBB's own pages disagree on international notice.** Its Mobilitätsservice page says **24 hours** before travel for all journeys from Austria abroad or from abroad to Austria; its easy-to-read page says **36 hours** for travel to, from or through Germany, Denmark or Romania and 24 hours for other international journeys, while another sentence says 48 hours. Plan on 36–48 hours for a cross-border trip involving Austria.
 - **Eurostar's direction page gives different turn-up times** by route: 60 minutes for journeys involving London and 30 minutes for France–Belgium–Netherlands–Germany journeys. The help centre separately recommends arriving 75 minutes before departure for London wheelchair bookings.
+- **Spain's station count differs by source.** Renfe's service page lists 70 permanent stations and 77 punctual stations (147); the government portal (Punto de Acceso General, 27 November 2026) lists 70 permanent and 76 punctual (146).
 
 ## What the service actually does at the station
 
