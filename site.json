@@ -33,5 +33,15 @@
       "label": "Contact"
     }
   ],
+  "ebook": {
+    "kicker": "Optional companion ebook",
+    "title": "Europe by Rail 2027: Passes, Fares, Night Trains & Big Events Playbook",
+    "blurb": "Our 139-page playbook for 2027: the Global Pass price list and break-even maths, pass-holder reservation fees on Eurostar, TGV and Nightjet, a booking-open calendar, city transport costs and the big events worth planning a train trip around.",
+    "specs": ["139-page PDF", "EPUB", "369-row booking planner CSV"],
+    "price": "$9",
+    "payhip": "https://payhip.com/b/T47ke",
+    "gumroad": "https://auto7bahn.gumroad.com/l/europe-by-rail-2027-playbook",
+    "note": "Our own companion guide to this site. Optional — every article stays free to read."
+  },
   "extra_head": "<meta name=\"google-adsense-account\" content=\"ca-pub-6021628303154540\">\n<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6021628303154540\" crossorigin=\"anonymous\"></script>"
 }
