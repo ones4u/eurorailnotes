@@ -1,6 +1,8 @@
 ---
 title: "Dutch train fares in 2026 and 2027: NS's fare-unit table, the 4.7% January rise, OVpay and the €6 OV-pas"
 description: "NS raises ticket and most season-ticket prices by an average 4.7% on 1 January 2027. A second-class single priced at 20 fare units goes from €5.80 to €6.00 and at 60 units from €14.70 to €15.40; the ICE/IC Direct supplement rises from €3.20 to €3.40; paper tickets cost €1.70 extra; and the OV-chipkaart gives way to the €6 OV-pas. Every 2026 and 2027 price, the off-peak rules, and break-even maths for NS Flex Dal Voordeel, Weekend Vrij and Dal Vrij."
+seo_title: "Dutch NS train fares 2026–2027: the 4.7% January rise"
+seo_desc: "NS raises fares 4.7% on 1 January 2027: a 20-unit single goes €5.80 to €6.00, the ICE supplement €3.20 to €3.40, and a €6 OV-pas replaces OV-chipkaart."
 slug: netherlands-ns-train-fares-2026-2027
 date: 2026-12-18
 tags: netherlands, ns, dutch trains, ov-chipkaart, ovpay, ns flex, fares

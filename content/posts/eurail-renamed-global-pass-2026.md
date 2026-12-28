@@ -1,6 +1,8 @@
 ---
 title: "Eurail is gone: how to buy Europe's 33-country rail pass in 2026"
 description: The Eurail name has been folded into Interrail, and the Global Pass is what you buy now. The 2026 prices, the age rules and the conditions that decide what it covers.
+seo_title: "Eurail is now the Global Pass: 2026 prices and coverage"
+seo_desc: "Eurail has been folded into Interrail and the Global Pass is what you buy now: 2026 prices, age rules, 33-country coverage and what it does not include."
 slug: eurail-renamed-global-pass-2026
 date: 2026-12-15
 tags: rail passes, eurail, interrail, planning

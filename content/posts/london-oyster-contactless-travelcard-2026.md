@@ -1,6 +1,8 @@
 ---
 title: "London fares in 2026: Oyster, contactless or a Travelcard — the £10.50 card fee, the £44.70 weekly cap and the 20p gap that decides which one wins"
 description: Contactless and Oyster charge the same adult fares and both have daily and Monday-to-Sunday weekly caps. The differences are the £10.50 Oyster card fee, the Railcard discount that only Oyster can carry, and the monthly and annual Travelcards that contactless cannot hold. Every 2026 cap, Travelcard price, bus fare and worked commuter comparison from TfL's own tables.
+seo_title: "London Oyster vs contactless vs Travelcard: 2026 fares"
+seo_desc: "Oyster, contactless or a Travelcard in 2026: the £10.50 card fee, the £44.70 weekly cap, daily caps, bus fare and the 20p gap that picks the winner."
 slug: london-oyster-contactless-travelcard-2026
 date: 2026-12-18
 tags: london, oyster, contactless, travelcard, tfl, fares, commuting

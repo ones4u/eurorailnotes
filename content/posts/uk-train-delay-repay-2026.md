@@ -1,6 +1,8 @@
 ---
 title: "UK train delays in 2026: the 15-, 30- and 60-minute thresholds, the 25/50/100% bands — and the 28-day deadline that decides your claim"
 description: "All DfT-contracted train operators pay Delay Repay from 30 minutes late, and 13 of them pay from 15 minutes. The bands are 25% of a single fare at 15–29 minutes, 50% at 30–59, 100% at 60 or more, and 100% of a return at two hours. LNER and ScotRail start at 30 minutes, Grand Central at 60. Season-ticket formulas, worked examples and the 28-day claim deadline from the National Rail Conditions of Travel 2026."
+seo_title: "UK train Delay Repay 2026: the 15, 30 and 60-minute bands"
+seo_desc: "Delay Repay 2026: 30-minute threshold at all DfT operators (15 minutes at 13 of them), 25/50/100% bands, and the 28-day claim deadline."
 slug: uk-train-delay-repay-2026
 date: 2026-12-18
 tags: uk, delay repay, train delays, compensation, national rail

@@ -1,7 +1,7 @@
 {
   "name": "Euro Rail Notes",
   "initials": "ER",
-  "title": "Euro Rail Notes — rail passes, reservations and train travel in Europe",
+  "title": "Euro Rail Notes — Europe by rail, pass and fare guides",
   "tagline": "How Europe's trains are actually priced, from the pass conditions to the per-day maths.",
   "description": "Practical notes on train travel in Europe: the 33-country Global Pass, travel-day arithmetic, seat reservations and what a rail trip really costs.",
   "author": "Euro Rail Notes",
@@ -37,11 +37,17 @@
     "kicker": "Optional companion ebook",
     "title": "Europe by Rail 2027: Passes, Fares, Night Trains & Big Events Playbook",
     "blurb": "Our 139-page playbook for 2027: the Global Pass price list and break-even maths, pass-holder reservation fees on Eurostar, TGV and Nightjet, a booking-open calendar, city transport costs and the big events worth planning a train trip around.",
-    "specs": ["139-page PDF", "EPUB", "369-row booking planner CSV"],
+    "specs": [
+      "139-page PDF",
+      "EPUB",
+      "369-row booking planner CSV"
+    ],
     "price": "$9",
     "payhip": "https://payhip.com/b/T47ke",
     "gumroad": "https://auto7bahn.gumroad.com/l/europe-by-rail-2027-playbook",
     "note": "Our own companion guide to this site. Optional — every article stays free to read."
   },
-  "extra_head": "<meta name=\"google-adsense-account\" content=\"ca-pub-6021628303154540\">\n<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6021628303154540\" crossorigin=\"anonymous\"></script>"
+  "extra_head": "<meta name=\"google-adsense-account\" content=\"ca-pub-6021628303154540\">\n<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6021628303154540\" crossorigin=\"anonymous\"></script>",
+  "blog_title": "Euro Rail Notes guides: rail passes, fares and reservations",
+  "blog_description": "Every Euro Rail Notes guide: European rail passes, fares, reservations, night trains and city transport tickets, checked against official sources."
 }

@@ -1,6 +1,8 @@
 ---
 title: "UK Railcards in 2026: nine cards from £20 to £80, the £105 of tickets that makes a £35 card pay, and the time rules that decide whether it ever does"
 description: Every Railcard in Great Britain cuts a third off — or, for the 16-17 Saver, half. What each one costs, the exact amount of full-price travel that repays it, the minimum fares and the 09:30 and 10:00 cut-offs, and the one card that cannot be used on Advance tickets at all.
+seo_title: "UK Railcards 2026: nine cards from £20 to £80, break-even"
+seo_desc: "Every UK Railcard in 2026: what each costs from £20 to £80, how much full-price travel repays it, the 09:30 and 10:00 cut-offs and the limits."
 slug: uk-railcards-break-even-2026
 date: 2026-12-18
 tags: railcards, uk trains, fares, saving money

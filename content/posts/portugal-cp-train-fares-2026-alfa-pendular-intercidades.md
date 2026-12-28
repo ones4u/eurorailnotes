@@ -1,6 +1,8 @@
 ---
 title: "Portugal by train in 2026: CP's four Lisbon–Porto fares from €20.65, the Promo ticket at €10.50 — and the 65% rule that decides what you pay"
 description: "On CP's 2026 price list, Lisbon to Porto is €20.65 on the Regional, €22.70 InterRegional, €28.05 Intercidades and €35.70 on the Alfa Pendular. Booking 8 or more days ahead cuts Alfa Pendular and Intercidades fares by up to 65% (Promo tickets from €10.50 to Porto), 5–7 days ahead by up to 56%. Every price by class, the 10% return ticket, child and senior discounts, and the rules that make Promo seats non-refundable."
+seo_title: "Portugal train fares 2026: Lisbon–Porto from €20.65"
+seo_desc: "Lisbon to Porto on CP in 2026: €20.65 Regional, €28.05 Intercidades, €35.70 Alfa Pendular, and Promo tickets from €10.50 booked 8+ days ahead."
 slug: portugal-cp-train-fares-2026-alfa-pendular-intercidades
 date: 2026-12-18
 tags: portugal, cp, comboios de portugal, alfa pendular, intercidades, train fares

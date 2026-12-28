@@ -1,6 +1,8 @@
 ---
 title: "Paris public transport fares in 2026 and 2027: Navigo at €90.80 rising to €93.40 a month, a €2.55 métro ticket rising to €2.60 — and a €3.40 bank-card trap from 1 January"
 description: "Île-de-France Mobilités published its 2027 fares on 9 December 2026: a 2.8% average rise from 1 January 2027. The métro-train-RER single goes from €2.55 to €2.60, the bus-tram ticket from €2.05 to €2.10, Navigo Jour from €12.30 to €12.60, Navigo Semaine from €32.40 to €33.40, Navigo Mois from €90.80 to €93.40 and the airport ticket from €14 to €14.90. A métro ticket bought by tapping a bank card will cost €3.40 in 2027 — 80 cents more than the same ticket on a Navigo Easy card or phone. Here are both years' full fare tables, the break-even points and what to buy for a 3-day, 5-day or weekly trip."
+seo_title: "Paris transport fares 2027: Navigo €93.40, métro €2.60"
+seo_desc: "Paris fares from 1 January 2027: métro ticket €2.55 to €2.60, Navigo Mois €90.80 to €93.40, and €3.40 to tap a bank card — plus 2026 tables."
 slug: paris-public-transport-fares-2026-2027-navigo-tickets-airports
 date: 2026-12-19
 tags: Paris, Navigo, Île-de-France Mobilités, transit fares, 2027

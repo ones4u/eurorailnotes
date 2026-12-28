@@ -1,6 +1,8 @@
 ---
 title: "Britain's three train fares in 2026: the £10 that changes an Advance, the £5 admin fee, and the refund rule that changed on 1 April"
 description: Advance, Off-Peak and Anytime tickets do three different jobs on the same route. What each one allows, the exact cost of changing or abandoning one, the 09:30 clock — and why the new National Rail Conditions of Travel have made a flexible ticket much less flexible than its name.
+seo_title: "UK train fares 2026: Advance vs Off-Peak vs Anytime"
+seo_desc: "Advance, Off-Peak and Anytime compared for 2026: what each allows, the £10 change, the £5 admin fee and the refund rule that changed on 1 April."
 slug: uk-train-fares-advance-off-peak-anytime-2026
 date: 2026-12-18
 tags: uk trains, fares, advance tickets, refunds, national rail

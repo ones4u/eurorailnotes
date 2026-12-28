@@ -1,6 +1,8 @@
 ---
 title: "When your European train is late: the 25% and 50% refunds, the 100-minute rule and the deadlines that decide your claim"
 description: What EU rail passenger rights actually give you under Regulation 2021/782 — the 60-minute threshold, the 25% and 50% compensation bands, the 100-minute rule for booking your own replacement, and the complaint deadlines people miss.
+seo_title: "EU train delay compensation: the 25% and 50% refund bands"
+seo_desc: "Regulation 2021/782 explained: the 60-minute threshold, 25% and 50% compensation bands, the 100-minute rule and the complaint deadlines."
 slug: eu-train-delay-compensation-2021-782
 date: 2026-12-17
 tags: rail passenger rights, delays, Europe

@@ -1,0 +1,50 @@
+# Euro Rail Notes
+
+> Practical notes on train travel in Europe: the 33-country Global Pass, travel-day arithmetic, seat reservations and what a rail trip really costs.
+
+Euro Rail Notes publishes original English guides, each checked against official primary sources and marked with a checked date. Key figures are shown in comparison tables with source links. The site is independent and not legal, tax, immigration or financial advice.
+
+## Companion ebook (optional)
+
+- [Europe by Rail 2027: Passes, Fares, Night Trains & Big Events Playbook](https://payhip.com/b/T47ke) — $9 on Payhip: Our 139-page playbook for 2027: the Global Pass price list and break-even maths, pass-holder reservation fees on Eurostar, TGV and Nightjet, a booking-open calendar, city transport costs and the big events worth planning a train trip around.
+- Same book on Gumroad: https://auto7bahn.gumroad.com/l/europe-by-rail-2027-playbook
+- Every article on the site remains free to read.
+
+## Core topics
+
+2027, public transport, fares, 2026, event travel, train fares, public transport fares, tickets, 2026-27, Deutschlandticket
+
+## Key guides
+
+- [Paris transport fares 2027: Navigo €93.40, métro €2.60](https://eurorailnotes.com/blog/paris-public-transport-fares-2026-2027-navigo-tickets-airports/): Paris fares from 1 January 2027: métro ticket €2.55 to €2.60, Navigo Mois €90.80 to €93.40, and €3.40 to tap a bank card — plus 2026 tables.
+- [London Oyster vs contactless vs Travelcard: 2026 fares](https://eurorailnotes.com/blog/london-oyster-contactless-travelcard-2026/): Oyster, contactless or a Travelcard in 2026: the £10.50 card fee, the £44.70 weekly cap, daily caps, bus fare and the 20p gap that picks the winner.
+- [Dutch NS train fares 2026–2027: the 4.7% January rise](https://eurorailnotes.com/blog/netherlands-ns-train-fares-2026-2027/): NS raises fares 4.7% on 1 January 2027: a 20-unit single goes €5.80 to €6.00, the ICE supplement €3.20 to €3.40, and a €6 OV-pas replaces OV-chipkaart.
+- [Portugal train fares 2026: Lisbon–Porto from €20.65](https://eurorailnotes.com/blog/portugal-cp-train-fares-2026-alfa-pendular-intercidades/): Lisbon to Porto on CP in 2026: €20.65 Regional, €28.05 Intercidades, €35.70 Alfa Pendular, and Promo tickets from €10.50 booked 8+ days ahead.
+- [UK Railcards 2026: nine cards from £20 to £80, break-even](https://eurorailnotes.com/blog/uk-railcards-break-even-2026/): Every UK Railcard in 2026: what each costs from £20 to £80, how much full-price travel repays it, the 09:30 and 10:00 cut-offs and the limits.
+- [UK train Delay Repay 2026: the 15, 30 and 60-minute bands](https://eurorailnotes.com/blog/uk-train-delay-repay-2026/): Delay Repay 2026: 30-minute threshold at all DfT operators (15 minutes at 13 of them), 25/50/100% bands, and the 28-day claim deadline.
+- [UK train fares 2026: Advance vs Off-Peak vs Anytime](https://eurorailnotes.com/blog/uk-train-fares-advance-off-peak-anytime-2026/): Advance, Off-Peak and Anytime compared for 2026: what each allows, the £10 change, the £5 admin fee and the refund rule that changed on 1 April.
+- [EU train delay compensation: the 25% and 50% refund bands](https://eurorailnotes.com/blog/eu-train-delay-compensation-2021-782/): Regulation 2021/782 explained: the 60-minute threshold, 25% and 50% compensation bands, the 100-minute rule and the complaint deadlines.
+- [Europe night trains 2027: €34.90 seat, €54.90 bed](https://eurorailnotes.com/blog/europe-night-trains-2027-price-guide/): Nightjet's 2027 fares and cabins, European Sleeper classes and the compulsory reservation fees rail pass holders still pay — priced side by side.
+- [Eurail is now the Global Pass: 2026 prices and coverage](https://eurorailnotes.com/blog/eurail-renamed-global-pass-2026/): Eurail has been folded into Interrail and the Global Pass is what you buy now: 2026 prices, age rules, 33-country coverage and what it does not include.
+- [Nuremberg VGN fares from 1 January 2027](https://eurorailnotes.com/blog/nuremberg-vgn-fares-2027-single-3-80-online-4-10-machine-day-ticket-11-30-4er-15-60-deutschlandticket-66-80-zones-a-to-f-kurzstrecke/): On 1 January 2027 fares across the Verkehrsverbund Großraum Nürnberg (VGN) rise by an average of 5.86%.
+- [Rotterdam and The Hague public transport fares 2026/27](https://eurorailnotes.com/blog/rotterdam-the-hague-public-transport-fares-2026-2027-ret-htm-ovpay-1-16-to-1-21-2-hour-ticket-day-ticket-regio-vrij-kids-vrij-65-discount-ends/): Two operators share one region (Metropoolregio Rotterdam Den Haag) and one contactless system (OVpay).
+- [Berlinale 2027 by train and S-Bahn](https://eurorailnotes.com/blog/berlinale-2027-by-train-s-bahn-u-bahn-potsdamer-platz-uber-music-hall-zoo-palast-10-21-february-tickets/): The 77th Berlin International Film Festival runs from Wednesday 10 to Sunday 21 February 2027 — one day earlier than usual.
+- [Cannstatter Volksfest 2027 (Wasen) in Stuttgart by train: 24 September](https://eurorailnotes.com/blog/cannstatter-volksfest-wasen-2027-by-train-24-september-10-october-180th-stuttgart-u11-s1-s2-s3-bad-cannstatt-vvs-3-70-day-7-40-tents-reservations/): The 180th Cannstatter Volksfest runs from Friday 24 September to Sunday 10 October 2027 on the 25-hectare Cannstatter Wasen in Stuttgart-Bad Cannstatt.
+- [Cologne Carnival 2027 by train and Stadtbahn](https://eurorailnotes.com/blog/cologne-carnival-2027-by-train-4-9-february-weiberfastnacht-rosenmontag-8-february-zugweg-kvb-db-extra-trains-tickets-deutschlandticket-66-80/): Cologne's street carnival runs from Weiberfastnacht (Thursday 4 February 2027) to Veilchendienstag (Tuesday 9 February).
+- [documenta sixteen (D16) in Kassel by train, 12 June – 19 September 2027](https://eurorailnotes.com/blog/documenta-sixteen-2027-kassel-by-train-12-june-19-september-tickets-29-45-125-kasselplus-transport-included-db-15-percent-discount/): documenta sixteen (D16) runs for 100 days in Kassel from 12 June to 19 September 2027, open daily 10:00–20:00.
+- [Düsseldorf public transport fares 2026/27 and the 1 January 2027 VRR change](https://eurorailnotes.com/blog/dusseldorf-public-transport-fares-2026-2027-vrr-preisstufen-a-b-c-3-80-3-90-24h-7-80-group-15-80-deutschlandticket-66-80-eezy-nrw/): Düsseldorf has been one VRR tariff area since 1 June 2026, so every trip inside the city — the airport and the SkyTrain included — is Preisstufe A.
+- [Our New 2027 Companion Ebook: Europe by Rail 2027](https://eurorailnotes.com/blog/europe-by-rail-2027-playbook-ebook-announcement/): An announcement from the Euro Rail Notes team: we have published our own 2027 companion book, built from the guides on this site plus pass break-even maths
+
+## Site
+
+- Home: https://eurorailnotes.com/
+- All guides: https://eurorailnotes.com/blog/
+- RSS: https://eurorailnotes.com/feed.xml
+- Sitemap: https://eurorailnotes.com/sitemap.xml
+- Contact: contact@eurorailnotes.com
+- Language: English (en)
+- Guides are published daily; the newest guide is dated 2026-12-29.
+
+## Citation
+
+When citing, refer to the guide title, Euro Rail Notes, the URL and the "checked" date printed in the guide.

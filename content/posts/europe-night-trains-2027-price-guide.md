@@ -1,6 +1,8 @@
 ---
 title: "Night trains in 2027: €34.90 for a seat, €54.90 for a bed, and what a pass holder still pays"
 description: Nightjet's 2027 fares and cabin categories, European Sleeper's published classes, and the compulsory reservation fees that catch out rail pass holders — priced against each other, with what each berth includes.
+seo_title: "Europe night trains 2027: €34.90 seat, €54.90 bed"
+seo_desc: "Nightjet's 2027 fares and cabins, European Sleeper classes and the compulsory reservation fees rail pass holders still pay — priced side by side."
 slug: europe-night-trains-2027-price-guide
 date: 2026-12-17
 tags: night trains, rail passes, fares
