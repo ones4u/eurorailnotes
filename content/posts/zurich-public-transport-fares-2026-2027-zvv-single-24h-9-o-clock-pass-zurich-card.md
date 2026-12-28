@@ -2,6 +2,7 @@
 title: "Zurich public transport fares from 13 December 2026: CHF 4.80 a city single, CHF 9.60 for 24 hours, CHF 91 a month — and when the CHF 36 Zürich Card or the 9 O'Clock Pass wins"
 description: "ZVV's 2026/27 fares took effect on 13 December 2026: a 1–2 zone single is CHF 4.80 and a 24-hour ticket CHF 9.60 because Zurich's city zone 110 counts as two zones. A 3-zone single to the airport or Uetliberg is CHF 7.40, all zones CHF 18.40, a monthly NetzPass for the city CHF 91 (CHF 840 a year) and the 9 O'Clock Pass CHF 94 for the wider Zurich area. The Zürich Card is CHF 36 for 24 hours and CHF 69 for 72 hours — full tables, break-even maths, night travel and half-fare rules."
 slug: zurich-public-transport-fares-2026-2027-zvv-single-24h-9-o-clock-pass-zurich-card
+seo_desc: "Zurich ZVV fares from 13 Dec 2026: CHF 4.80 city single, CHF 9.60 for 24 hours, CHF 91 a month, and when the Zürich Card or 9 O'Clock Pass wins."
 date: 2026-12-22
 tags: Zurich, ZVV, public transport, fares, Switzerland, Zürich Card, 9 O'Clock Pass
 ---
