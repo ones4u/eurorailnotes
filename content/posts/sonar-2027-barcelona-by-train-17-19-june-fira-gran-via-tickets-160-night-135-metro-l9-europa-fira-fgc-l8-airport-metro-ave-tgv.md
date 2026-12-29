@@ -22,10 +22,10 @@ Everything below was checked on <time datetime="2026-12-30">30 December 2026</ti
 | **Sónar by Day** | **17, 18 and 19 June** (access included in SonarPass) |
 | **Sónar by Night** | **Friday 18 and Saturday 19 June** (Sónar by Night Pass covers both) |
 | **Venue** | **Fira Gran Via**, Av. Joan Carles I 64, 08908 L'Hospitalet de Llobregat (Barcelona) |
-| **Metro** | **L9 Sud** — Fira and Europa \| Fira stations; **L10 Sud** — Foc station |
-| **FGC (Catalan Railways)** | Lines **L8, S3, S4, S8, S9, R5, R50, R6 and R60** at Europa \| Fira |
+| **Metro** | **L9 Sud** — Fira and Europa/Fira stations; **L10 Sud** — Foc station |
+| **FGC (Catalan Railways)** | Lines **L8, S3, S4, S8, S9, R5, R50, R6 and R60** at Europa/Fira |
 | **Bus** | TMB lines **H12, V1, 46, 65 and 79** |
-| **From the airport** | **L9 Sud direct** to Fira and Europa \| Fira; TMB bus 46 to Pl. Europa |
+| **From the airport** | **L9 Sud direct** to Fira and Europa/Fira; TMB bus 46 to Pl. Europa |
 | **Main rail station** | Renfe **Barcelona-Sants**, **4 km** from the fairground |
 | **Fare zone** | **Zone 1** (L'Hospitalet de Llobregat is inside the zone 1 area) |
 | **Entry pass (30 Dec 2026)** | **SonarPass €160**; **Sónar by Night Pass €135** |
@@ -61,12 +61,12 @@ Fira de Barcelona lists the ways to reach Gran Via as follows.
 
 | Line | Station | Notes |
 | --- | --- | --- |
-| **Metro L9 Sud** | **Fira** and **Europa \| Fira** | Two stations serve the venue |
+| **Metro L9 Sud** | **Fira** and **Europa/Fira** | Two stations serve the venue |
 | **Metro L10 Sud** | **Foc** | The second nearest metro station |
-| **FGC L8, S3, S4, S8, S9, R5, R50, R6, R60** | **Europa \| Fira** | All the FGC lines through Europa \| Fira end their routes at **Espanya**, beside the Gran Via site |
+| **FGC L8, S3, S4, S8, S9, R5, R50, R6, R60** | **Europa/Fira** | All the FGC lines through Europa/Fira end their routes at **Espanya**, beside the Gran Via site |
 | **TMB bus H12, V1, 46, 65, 79** | — | Fira's listed bus lines; line **46** connects the airport (Pl. Europa stop) and the city |
 | **Renfe** | **Barcelona-Sants**, 4 km away | Connected to regional, national and international rail |
-| **Airport** | **L9 Sud direct** to Fira and Europa \| Fira | From **T1** and **T2** |
+| **Airport** | **L9 Sud direct** to Fira and Europa/Fira | From **T1** and **T2** |
 | **Taxi** | Ranks at the fairground | More than 10,500 taxis in Barcelona and the metropolitan area; official fares in the "AMB Taxi Barcelona" app |
 | **By road** | 4,580 parking places at Gran Via | GPS 41.35448, 2.12698; AP-7, AP-2, A-2, C-16, C-58, C-31, C-32, C-33 |
 
@@ -125,9 +125,9 @@ A festival-goer arrives at Barcelona airport on **Thursday 17 June**, stays near
 
 | Leg | Ticket | Cost |
 | --- | --- | --- |
-| Airport T1 → Europa \| Fira (L9 Sud) | Airport metro ticket | €6.15 |
+| Airport T1 → Europa/Fira (L9 Sud) | Airport metro ticket | €6.15 |
 | Thursday to Sunday in the city — 8 journeys (to the venue and back each day) | **T-casual** (10 journeys) | €13.60 |
-| Europa \| Fira → airport T1 (L9 Sud) | Airport metro ticket | €6.15 |
+| Europa/Fira → airport T1 (L9 Sud) | Airport metro ticket | €6.15 |
 | **Total for 8 city journeys plus both airport legs** | | **€25.90** |
 | **Alternative: T-usual** | 30 days unlimited zone 1 **plus** the airport metro stations | **€23.80 — €2.10 less** |
 
@@ -141,7 +141,7 @@ The T-usual is the better buy as soon as the trip includes the airport metro in 
 - **Ticket prices will rise.** The festival's own note says "ticket prices will increase progressively as the festival approaches" — the €160 SonarPass is the 30 December 2026 price, not a promise for June 2027.
 - **TMB's operating-hours page is headed 2026.** It was the current schedule at 30 December 2026; 2027 hours had not been published. The Saturday continuous service and Friday-to-02:00 rule are the standard weekly pattern, but re-check close to the dates.
 - **The "D" in SonarPass+D is not explained on the tickets page.** The pass costs €15 more than the SonarPass (€175 against €160); the festival's own description of the 2027 edition is "music, creativity and technology".
-- **L9 Sud's four shorter-hours stations are not the venue's.** Mas Blau, Mercabarna and Parc Logístic (L9 Sud) and ZAL \| Riu Vell, Ecoparc and Port Comercial \| La Factoria (L10 Sud) close at 24:00 seven days a week; Fira and Europa \| Fira do not.
+- **L9 Sud's four shorter-hours stations are not the venue's.** Mas Blau, Mercabarna and Parc Logístic (L9 Sud) and ZAL–Riu Vell, Ecoparc and Port Comercial–La Factoria (L10 Sud) close at 24:00 seven days a week; Fira and Europa/Fira do not.
 - **The airport metro gate is not covered by an ordinary ticket.** A single, T-casual, T-familiar or T-grup does not open the gates at Aeroport T1 or Aeroport T2 — you need the €6.15 airport ticket (or T-usual, T-dia, T-jove or Hola Barcelona). The same tickets do work on bus 46 and on the R2 Nord train from Terminal T2. Our [Barcelona fares guide](/blog/barcelona-public-transport-fares-2026-2027-tmb-atm-tickets/) has the full validity table.
 - **Not covered here:** the city's night buses (Nitbus) route by route, hotel prices, and the Sónar+D programme details.
 
