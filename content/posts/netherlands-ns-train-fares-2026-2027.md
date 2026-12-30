@@ -1,16 +1,21 @@
 ---
-title: "Dutch train fares in 2026 and 2027: NS's fare-unit table, the 4.7% January rise, OVpay and the €6 OV-pas"
-description: "NS raises ticket and most season-ticket prices by an average 4.7% on 1 January 2027. A second-class single priced at 20 fare units goes from €5.80 to €6.00 and at 60 units from €14.70 to €15.40; the ICE/IC Direct supplement rises from €3.20 to €3.40; paper tickets cost €1.70 extra; and the OV-chipkaart gives way to the €6 OV-pas. Every 2026 and 2027 price, the off-peak rules, and break-even maths for NS Flex Dal Voordeel, Weekend Vrij and Dal Vrij."
-seo_title: "Dutch NS train fares 2026–2027: the 4.7% January rise"
-seo_desc: "NS raises fares 4.7% on 1 January 2027: a 20-unit single goes €5.80 to €6.00, the ICE supplement €3.20 to €3.40, and a €6 OV-pas replaces OV-chipkaart."
+title: "Dutch train fares in 2026 and 2027: NS's fare-unit table, the 4.7% rise postponed to 1 June 2027, OVpay and the €6 OV-pas"
+description: "NS raises ticket and most season-ticket prices by an average 4.7%, postponed from 1 January to 1 June 2027. A second-class single priced at 20 fare units goes from €5.80 to €6.00 and at 60 units from €14.70 to €15.40; the ICE/IC Direct supplement rises from €3.20 to €3.40; paper tickets cost €1.70 extra; and the OV-chipkaart gives way to the €6 OV-pas. Every 2026 and 2027 price, the off-peak rules, and break-even maths for NS Flex Dal Voordeel, Weekend Vrij and Dal Vrij."
+seo_title: "Dutch NS train fares 2026–2027: the 4.7% rise from 1 June"
+seo_desc: "NS postponed its 4.7% fare rise to 1 June 2027: a 20-unit single goes €5.80 to €6.00, the ICE supplement €3.20 to €3.40, and a €6 OV-pas replaces OV-chipkaart."
 slug: netherlands-ns-train-fares-2026-2027
 date: 2026-12-18
+date_modified: 2026-12-31
 tags: netherlands, ns, dutch trains, ov-chipkaart, ovpay, ns flex, fares
 ---
 
 Dutch domestic train tickets on **NS** are priced by distance in **fare units** rather than by route name, and the price of a unit goes up on **1 January 2027**. NS announced on 20 October 2026 that tickets and most season tickets rise by an **average of 4.7%** — made up of expected 2027 inflation, a correction for 2026, and a catch-up for missed indexation in 2020–2023.
 
-Two other changes matter as much as the fares: the **OV-chipkaart** is being replaced by the **OV-pas** (€6 for a new card, usually free with a subscription), and a paper ticket bought at a machine or service desk costs **€1.70 more** from 2027 than an e-ticket. Here are the 2026 prices and the 1 January 2027 prices side by side, from NS's consumer price lists UD.2025.4.11 and UD.2026.16.10 and NS's own announcement, checked on **18 December 2026**. All prices include 9% VAT unless stated. If you are travelling on to Belgium, our [Belgium train fares guide](/blog/belgium-train-fares-2026-train-plus-weekend/) covers its 2026 prices and the 1 February 2027 rise; for Germany, see the [Deutschland-Ticket guide](/blog/deutschland-ticket-2026-2027-guide/).
+Two other changes matter as much as the fares: the **OV-chipkaart** is being replaced by the **OV-pas** (€6 for a new card, usually free with a subscription), and a paper ticket bought at a machine or service desk costs **€1.70 more** from 2027 than an e-ticket. Here are the 2026 prices and the 1 January 2027 prices side by side, from NS's consumer price lists UD.2025.4.11 and UD.2026.16.10 and NS's own announcement, checked on **18 December 2026**. All prices include 9% VAT unless stated.
+
+**Update, checked 31 December 2026:** NS announced on 24 November 2026 that the 4.7% fare rise described in this guide has been **postponed from 1 January 2027 to 1 June 2027**, after an agreement with the Ministry of Infrastructure and Water Management. Travellers keep the 2026 fares for the first five months of 2027. Read every "from 1 January 2027" price in the tables below as applying from **1 June 2027**; the 2026 price list stays in force through 31 May 2027. NS announced the change in [Prijs treinkaartje blijft tot 1 juni gelijk](https://nieuws.ns.nl/prijs-treinkaartje-blijft-tot-1-juni-gelijk/) (24 November 2026).
+
+If you are travelling on to Belgium, our [Belgium train fares guide](/blog/belgium-train-fares-2026-train-plus-weekend/) covers its 2026 prices and the 1 February 2027 rise; for Germany, see the [Deutschland-Ticket guide](/blog/deutschland-ticket-2026-2027-guide/).
 
 ## The key numbers: 2026 vs 1 January 2027
 

@@ -6,6 +6,12 @@ date: 2026-12-17
 tags: Germany, rail passes, fares
 ---
 
+## Quick Summary (TL;DR)
+
+- **The Deutschland-Ticket costs €63 a month until 31 December 2026 and €66.80 a month from 1 January 2027** — the fourth price since the €49 launch in May 2023, and the first set by the price index the transport ministers adopted in March 2026.
+- **It covers all buses, trams, U-Bahn, S-Bahn and regional RB/RE trains nationwide in second class, but not ICE, IC or EC long-distance trains or first class**, and it is personal and non-transferable.
+- **It is sold only as a subscription that runs by calendar month:** cancel by the 10th and it ends on the last day of that month, cancel later and it ends a month later, and buying after the 10th means paying for both the current month and the next.
+
 The Deutschland-Ticket is the only flat fare in Europe that covers an entire country's local and regional transport for a month. It costs **€63 a month until 31 December 2026** and **€66.80 a month from 1 January 2027** — the fourth price since it launched at €49 in May 2023.
 
 For anyone arriving in Germany for a month or more, it is usually the first ticket to consider. For anyone planning to ride ICE trains between cities, it is the wrong ticket entirely. The rules that decide which of those you are:
@@ -84,6 +90,24 @@ The comparison that matters for long-distance travellers is with a **BahnCard 10
 ## What this guide is not
 
 It does not cover the Länder-level discount schemes, the semester ticket arrangements for students, or the Jobticket variants employers negotiate — those are set locally and change independently of the national price. Nor does it list every operator exception; the national fare conditions govern, and each transport association publishes its own. Prices and terms are as published by DB and the NRW mobility portal on 17 December 2026.
+
+## Frequently Asked Questions
+
+### How much is the Deutschland-Ticket in 2027?
+
+€66.80 a month from 1 January 2027, up from €63 a month until 31 December 2026. That is €2.19 a day across an average month and €801.60 a year. The price rose from €49 (May 2023) to €58 (January 2025), €63 (January 2026) and now €66.80, and from 2027 it is adjusted annually by a price index rather than negotiated.
+
+### Does the Deutschland-Ticket cover ICE trains?
+
+No. It is valid on buses, trams, U-Bahn, S-Bahn and light rail and on regional RB and RE trains in second class, but not on ICE, IC or EC long-distance trains or in first class. It is personal and non-transferable, and photo ID can be asked for at a check.
+
+### How do I cancel the Deutschland-Ticket and what will I pay?
+
+Cancel by the 10th of a month and the subscription ends on the last day of that month; cancel after the 10th and it ends on the last day of the following month. Buying after the 10th means paying for both the current month and the next one. The ticket is valid for the whole calendar month, not from the date of purchase.
+
+### What happened to existing subscribers who missed the 30 November 2026 deadline?
+
+Existing subscribers had to accept the new price and DB Regio's supplementary fare conditions by 30 November 2026. Anyone who did not respond had the subscription cancelled with effect from 31 December 2026. A cancelled subscription can be reactivated through the Aboportal or the DB Navigator app ("Abo reaktivieren") until the registered cancellation date of 31 December 2026; travelling without a valid ticket costs an increased fare of at least €60.
 
 ## Sources
 
