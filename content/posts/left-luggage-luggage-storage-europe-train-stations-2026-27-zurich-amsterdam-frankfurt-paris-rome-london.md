@@ -78,6 +78,7 @@ DB's own page for Frankfurt Hbf lists two locker sizes, both for 24 hours, with 
 | Medium | 59.1 × 34.7 × 82.4 | **€7.50** | €5 per item |
 | Large | 90.8 × 51.9 × 82.4 | **€9.50** | €5 per item |
 
+- **Will your case fit:** the small and medium compartments are both **34.7 cm** across — the medium is taller, not wider — so a case thicker than 34.7 cm fits neither. To try a suitcase's own measurements against these three compartments, the free [Luggage Storage Guide locker size checker](https://luggagestorageguide.com/tools/locker-size/) lists the Gare de Lyon dimensions and rates.
 - **Where and when:** Gare de Lyon, **Hall 3, level −1**, on the Rue de Bercy side; open **06:15–22:00** every day including holidays (Paris je t'aime). A 24-hour rental does not give round-the-clock access — collect before closing.
 - **The extension is priced per item, the first day per locker.** Once you go past 24 hours it is €5 per piece of luggage per additional 24 hours.
 - **Card payment:** SNCF has been moving lockers to card-only payment during autumn 2026 and warns that works in October–November 2026 can cut the number of lockers available; one guide still describes the Gare de Lyon lockers as cash-only, so read the payment notice at the terminal.
@@ -171,3 +172,4 @@ Our other luggage and station guides: [Luggage rules on European trains in 2026]
 - StowNear, [Left luggage at London Euston](https://stownear.com/stations/london-euston) (31 October 2026) — accessible guide's £7.50 / £12.50 figures that do not appear on Network Rail's pages; checked 25 December 2026.
 - VisitLondon, [Where to store luggage in London](https://www.visitlondon.com/traveller-information/essential-information/baggage-left-luggage) (updated May 2026) — Stasher from £1.49, Bounce from £1.95, LuggageHero from £1.49 an hour or £4.90 a day, Radical Storage from £1.90; checked 25 December 2026.
 - ÖBB, [Schließfächer am Wiener Hauptbahnhof](https://hauptbahnhofcity.oebb.at/de/services/schliessfaecher) — digital lockers, sizes S to 3XL, current prices shown in the booking process; checked 25 December 2026.
+- Luggage Storage Guide, [Locker Size Checker](https://luggagestorageguide.com/tools/locker-size/) — suitcase-to-compartment fit checker; lists the Gare de Lyon small (43.3 × 34.7 × 82.4 cm), medium (59.1 × 34.7 × 82.4 cm) and large (90.8 × 51.9 × 82.4 cm) compartments at €5.50 / €7.50 / €9.50 per first 24 hours; checked 30 December 2026.
