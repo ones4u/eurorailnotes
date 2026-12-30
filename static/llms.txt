@@ -16,6 +16,8 @@ Euro Rail Notes publishes original English guides, each checked against official
 
 ## Key guides
 
+- [Pinkpop 2027 by train: 18–20 June, Landgraaf, free shuttle from Heerlen, tickets €315/€155](https://eurorailnotes.com/blog/pinkpop-2027-by-train-18-20-june-landgraaf-heerlen-station-free-shuttle-ns-arriva-tickets-315-155-290-park-and-shuttle/): Pinkpop 2027, 18–20 June at Megaland Landgraaf plus Hoogmis on Thursday 17 June; weekend €315, day €155, group €290 pp, Hoogmis €57.75; NS Amsterdam–Heerlen €33.30 (147 min, 23 trains a day), Arriva RE18 from Aachen €7.50, free shuttle from Heerlen station Friday–Sunday plus campgrounds Thursday and Monday, extra trains until an hour after the festival, Park & Shuttle €37.50.
+- [Reykjavik bus fares 2026/27: Strætó single 700 kr from 4 January 2027](https://eurorailnotes.com/blog/reykjavik-public-transport-fares-2026-2027-straeto-single-700-30-day-12400-klapp-ten-7000-kapp-cap-night-bus-regional-buses/): Strætó capital-area fares from 4 Jan 2027: single 700 kr (was 690), youth 12–17 and seniors 67+ 350 kr, disability 210 kr, children 11 and under free; 30-day pass 12,400 kr, 12-month 124,000 kr, Klapp ten 7,000 kr; 75-minute transfer, Kapp cap 3 rides a day and 9 a week; regional and countryside cards separate.
 - [Malta public transport fares 2026/27: bus €2.00 winter, €19 12-journey card, Valletta ferry €3](https://eurorailnotes.com/blog/malta-public-transport-fares-2026-2027-tallinja-bus-single-2-00-winter-2-50-summer-12-journeys-19-explore-7-day-25-valletta-ferry-3-gozo-channel-2027/): tallinja bus single €2.00 winter (18 Oct 2026–12 Jun 2027) or €2.50 summer, night/TD €3.00, TD1 €3.50, 12 journeys €19, Explore Flex 4-day from €21 and 7-day €27, Explore Adult 7-day €25, child €7; Valletta ferry €3.00 single / €5.00 return; Gozo Channel non-resident fares rise on 1 Jan 2027 (adult €11, car €22) with free resident travel.
 - [Bergen public transport fares 2026/27: Skyss single NOK 51, 30-day NOK 504](https://eurorailnotes.com/blog/bergen-public-transport-fares-2026-2027-skyss-single-51-24-hour-136-7-day-315-30-day-504-zone-a-bybanen-airport-travel-discount-family/): Skyss from 1 Nov 2026: zone A adult single NOK 51, 24-hour NOK 136, 7-day NOK 315, 30-day NOK 504 (cut from NOK 700 by a temporary state grant), child/senior half, student 40% off, youth 16–20 NOK 252 all Vestland; Bybanen to the airport in zone A; app travel discount up to 30%; penalty fare NOK 1,250.
 - [Bern public transport fares 2026/27: Libero single CHF 5.40, day CHF 10.80](https://eurorailnotes.com/blog/bern-public-transport-fares-2026-2027-libero-bernmobil-single-5-40-day-10-80-short-3-20-monthly-82-annual-738-bern-ticket-moonliner-gurtenbahn/): Bern zones 100/101 from 13 December 2026: single CHF 5.40 (CHF 3.00 half-fare), short hop CHF 3.20, day CHF 10.80, monthly CHF 82, annual CHF 738; 6-ride and 6-day discounts abolished; free Bern Ticket for hotel guests; Moonliner nights; Gurtenbahn CHF 7.20/13.00.
@@ -53,7 +55,7 @@ Euro Rail Notes publishes original English guides, each checked against official
 - Sitemap: https://eurorailnotes.com/sitemap.xml
 - Contact: contact@eurorailnotes.com
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-30.
+- Guides are published daily; the newest guide is dated 2026-12-31.
 
 ## Citation
 
