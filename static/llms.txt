@@ -16,6 +16,8 @@ Euro Rail Notes publishes original English guides, each checked against official
 
 ## Key guides
 
+- [Strasbourg public transport fares 2026/27: single €1.90, 24H Solo €4.60](https://eurorailnotes.com/blog/strasbourg-public-transport-fares-2026-2027-cts-single-1-90-2-10-2-50-24h-solo-4-60-72h-10-20-trio-10-20-badgeo-56-monthly-560-annual-alsa-24h-ems-4-60-kehl-airport/): CTS fares: single €1.90 (€2.10 by bank card since 3 November 2026, €2.50 on board), packs of 10 €17.10, 24H Solo €4.60, 24H Trio €10.20, 72H Solo €10.20, monthly €56 or €560 a year (€28/€280 for under-26s and over-65s), Alsa+ 24H EMS €4.60 including the airport train and Kehl on tram line D.
+- [Open'er Festival 2027 by train: 30 June – 3 July, Gdynia-Kosakowo](https://eurorailnotes.com/blog/opener-festival-2027-by-train-30-june-3-july-gdynia-kosakowo-tickets-1185-565-gdynia-glowna-skm-11-zl-mzkzg-34-zl-free-of-shuttle/): tickets 1,185 zł four-day, 855 zł two-day, 565 zł one-day plus 5% fee; SKM Gdańsk Główny to Gdynia Główna 11 zł (19–34 min), MZKZG 24h rail plus cities 34 zł, free Open'er Festival bus from Gdynia Główna and the 2026 night trains 23:00–05:00.
 - [Paris transport fares 2027: Navigo €93.40, métro €2.60](https://eurorailnotes.com/blog/paris-public-transport-fares-2026-2027-navigo-tickets-airports/): Paris fares from 1 January 2027: métro ticket €2.55 to €2.60, Navigo Mois €90.80 to €93.40, and €3.40 to tap a bank card — plus 2026 tables.
 - [London Oyster vs contactless vs Travelcard: 2026 fares](https://eurorailnotes.com/blog/london-oyster-contactless-travelcard-2026/): Oyster, contactless or a Travelcard in 2026: the £10.50 card fee, the £44.70 weekly cap, daily caps, bus fare and the 20p gap that picks the winner.
 - [Dutch NS train fares 2026–2027: the 4.7% January rise](https://eurorailnotes.com/blog/netherlands-ns-train-fares-2026-2027/): NS raises fares 4.7% on 1 January 2027: a 20-unit single goes €5.80 to €6.00, the ICE supplement €3.20 to €3.40, and a €6 OV-pas replaces OV-chipkaart.
@@ -43,7 +45,7 @@ Euro Rail Notes publishes original English guides, each checked against official
 - Sitemap: https://eurorailnotes.com/sitemap.xml
 - Contact: contact@eurorailnotes.com
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-29.
+- Guides are published daily; the newest guide is dated 2026-12-30.
 
 ## Citation
 
