@@ -9,17 +9,17 @@ date_modified: 2026-12-31
 tags: netherlands, ns, dutch trains, ov-chipkaart, ovpay, ns flex, fares
 ---
 
-Dutch domestic train tickets on **NS** are priced by distance in **fare units** rather than by route name, and the price of a unit goes up on **1 January 2027**. NS announced on 20 October 2026 that tickets and most season tickets rise by an **average of 4.7%** — made up of expected 2027 inflation, a correction for 2026, and a catch-up for missed indexation in 2020–2023.
+Dutch domestic train tickets on **NS** are priced by distance in **fare units** rather than by route name, and the price of a unit goes up on **1 June 2027** — a 4.7% average rise announced on 20 October 2026 for 1 January 2027 and postponed on 24 November 2026. NS announced on 20 October 2026 that tickets and most season tickets rise by an **average of 4.7%** — made up of expected 2027 inflation, a correction for 2026, and a catch-up for missed indexation in 2020–2023.
 
-Two other changes matter as much as the fares: the **OV-chipkaart** is being replaced by the **OV-pas** (€6 for a new card, usually free with a subscription), and a paper ticket bought at a machine or service desk costs **€1.70 more** from 2027 than an e-ticket. Here are the 2026 prices and the 1 January 2027 prices side by side, from NS's consumer price lists UD.2025.4.11 and UD.2026.16.10 and NS's own announcement, checked on **18 December 2026**. All prices include 9% VAT unless stated.
+Two other changes matter as much as the fares: the **OV-chipkaart** is being replaced by the **OV-pas** (€6 for a new card, usually free with a subscription), and a paper ticket bought at a machine or service desk costs **€1.70 more** from 2027 than an e-ticket. Here are the 2026 prices and the 1 June 2027 prices side by side, from NS's consumer price lists UD.2025.4.11 and UD.2026.16.10 and NS's own announcement, checked on **31 December 2026**. All prices include 9% VAT unless stated.
 
-**Update, checked 31 December 2026:** NS announced on 24 November 2026 that the 4.7% fare rise described in this guide has been **postponed from 1 January 2027 to 1 June 2027**, after an agreement with the Ministry of Infrastructure and Water Management. Travellers keep the 2026 fares for the first five months of 2027. Read every "from 1 January 2027" price in the tables below as applying from **1 June 2027**; the 2026 price list stays in force through 31 May 2027. NS announced the change in [Prijs treinkaartje blijft tot 1 juni gelijk](https://nieuws.ns.nl/prijs-treinkaartje-blijft-tot-1-juni-gelijk/) (24 November 2026).
+**Update, checked 31 December 2026:** NS announced on 24 November 2026 that the 4.7% fare rise described in this guide has been **postponed from 1 January 2027 to 1 June 2027**, after an agreement with the Ministry of Infrastructure and Water Management. Travellers keep the 2026 fares for the first five months of 2027. The headings and tables below have been relabelled to **1 June 2027**; the 2026 price list stays in force through 31 May 2027. NS announced the change in [Prijs treinkaartje blijft tot 1 juni gelijk](https://nieuws.ns.nl/prijs-treinkaartje-blijft-tot-1-juni-gelijk/) (24 November 2026).
 
 If you are travelling on to Belgium, our [Belgium train fares guide](/blog/belgium-train-fares-2026-train-plus-weekend/) covers its 2026 prices and the 1 February 2027 rise; for Germany, see the [Deutschland-Ticket guide](/blog/deutschland-ticket-2026-2027-guide/).
 
-## The key numbers: 2026 vs 1 January 2027
+## The key numbers: 2026 vs 1 June 2027
 
-| Item | 2026 | From 1 January 2027 | Change |
+| Item | 2026 | From 1 June 2027 | Change |
 | --- | --- | --- | --- |
 | Single, 2nd class, 20 fare units | €5.80 | **€6.00** | +€0.20 (3.4%) |
 | Single, 2nd class, 40 fare units | €10.20 | **€10.70** | +€0.50 (4.9%) |
@@ -40,7 +40,7 @@ If you are travelling on to Belgium, our [Belgium train fares guide](/blog/belgi
 
 NS publishes a single table of **one-way tickets and day returns** by number of **fare units**, for second and first class. The number of units for a journey is set by distance (NS publishes a separate fare-unit map), so the same table applies across the NS network. Only routes operated by NS are covered; other carriers publish their own fares.
 
-- The **2026 table** applies until the end of 31 December 2026; the **2027 table** applies from 1 January 2027.
+- The **2026 table** applies until 31 May 2027; the **2027 table** applies from 1 June 2027.
 - A **paper ticket** bought at an NS service desk or ticket machine costs **€1.60 more in 2026 and €1.70 more in 2027** than an e-ticket. That surcharge also applies to the Railrunner, dog supplement and bicycle supplement bought as paper tickets.
 - An **e-ticket** bought on NS.nl or in the NS app, or a check-in with OVpay/OV-pas, pays the table price with no surcharge.
 
@@ -68,7 +68,7 @@ The 4.7% is an **average**. On this table the shortest journeys rise least (0–
 
 ## Supplements: ICE, IC Direct and the HSL
 
-- The **ICE / IC Direct supplement** is **€3.20 in 2026 and €3.40 from 1 January 2027**. It is charged once per journey on top of the fare.
+- The **ICE / IC Direct supplement** is **€3.20 in 2026 and €3.40 from 1 June 2027**. It is charged once per journey on top of the fare.
 - The **IC Direct Altijd Toeslag Vrij** monthly add-on — which waives the supplement — costs **€74.50 a month in 2026 and €77.95 in 2027**, and is only available with an NS Flex Altijd Vrij, Dal Vrij, Weekend Vrij or Traject Vrij season ticket. At €3.40 a supplement, it breaks even at **€77.95 ÷ €3.40 = 22.9 one-way trips a month** — so 23 supplements a month.
 - From the 2027 timetable, NS says the intercity runs directly from Groningen to Rotterdam via the HSL, so supplement machines will be available at Groningen, Assen and Zwolle as well as along the HSL.
 
@@ -173,7 +173,7 @@ The all-hours pass costs €418.70 a month in 2027 (€399.95 in 2026) in 2nd cl
 - With the OV-pas, gates no longer show your balance or fare: check journeys and costs in Mijn NS or at ovpay.nl, and top up via Mijn NS or a ticket machine.
 - **NS Flex Basis** is €0 a month, but passengers using an OV-chipkaart pay a one-off **€10 application fee**.
 
-## What else changes on 1 January 2027
+## What else changes on 1 June 2027
 
 - **Prices:** tickets and most season tickets rise by an average of **4.7%**.
 - **Railrunner** (children's day ticket) stays at **€2.50**; **Kids Vrij** stays free; **NS Flex Dal Voordeel for 12–17-year-olds** stays free.
@@ -198,8 +198,8 @@ This guide covers NS domestic fares, supplements and NS Flex season tickets in t
 
 - NS, [Prices (consumer rates)](https://www.ns.nl/en/service-and-contact/payment/consumer-rates) — single tickets (dog day ticket €3.70, group ticket €38.50 for 2–3 plus €4.50 per person 4–7, Railrunner €2.50, off-peak bike ticket €8.50, €1.60 paper surcharge); season tickets (NS Flex Basis €0 + one-off €10, Dal Voordeel €6.35/month, Weekend Vrij €39.50/€43.50 and 65+ €28.95/€32.95, Dal Vrij €127.95, Dal Vrij 65+ €59.95, Altijd Vrij €399.95, Traject Vrij route-dependent, pre-paid Dal Voordeel €76.20/year, Kids Vrij €0); ICE/IC Direct surcharge €3.20; supplement IC Direct Altijd Toeslag Vrij €74.50/month; checked 18 December 2026.
 - NS, [NS Prices 2026 (PDF, UD.2025.4.11)](https://ocp.ns.nl/caas/v1/media/148628/data/78970993885a4ca768bd568037cad555/ns-prijslijst-2026-en.pdf) — 2026 fare-unit tables for 2nd and 1st class (full, 20% discount, 40% discount), 2026 individual tickets and supplements (one-day travel card €66.60/€113.22, dog €3.70, bicycle €8.50, group ticket €38.50 + €4.50, Amsterdam and Holland travel tickets, monthly pass Vrij Reizen €479.50/€1,199.85), checked 18 December 2026.
-- NS, [NS Prices Consumers from 1 January 2027 (PDF, UD.2026.16.10)](https://ocp.ns.nl/caas/v1/media/194530/data/c80e7fbcebb28c610037e54ffb1413bf/ns-price-list-2027-eng.pdf) — 2027 NS Flex prices (Dal Voordeel €6.65, Weekend Vrij €41.50/€45.95, Weekend Vrij 65+ €29.95/€34.40, Dal Vrij €134.00, Dal Vrij 65+ €62.95, Altijd Vrij €418.70, first-class variants €52.50/€56.95/€178.00/€711.80), pre-paid Dal Voordeel €79.80, one-day travel card €69.80/€118.66, dog €3.90, bicycle €8.90, group ticket €40.00 + €4.75, Amsterdam/Holland travel tickets, monthly pass €502.00/€1,256.10, ICE/IC Direct supplement €3.40, IC Direct Altijd Toeslag Vrij €77.95, 2027 2nd-class fare-unit table, €1.70 paper surcharge, checked 18 December 2026.
-- NS, [NS maakt prijs treinkaartje 2027 bekend](https://nieuws.ns.nl/ns-maakt-prijs-treinkaartje-2027-bekend/), 20 October 2026 — average 4.7% rise from 1 January 2027 (inflation, 2026 correction and 2020–2023 catch-up indexation), Railrunner €2.50 unchanged, Kids Vrij free, Dal Voordeel 12–17 free, HSL supplement €3.20 to €3.40, direct Groningen–Rotterdam service via the HSL with supplement machines at Groningen, Assen and Zwolle, PrijsTijd Deals maximum discount 60% to 80% and same-day deals during 2027, OV-fiets €4.80 to €4.95, talks on Nederland Dal Vrij in summer 2027, checked 18 December 2026.
+- NS, [NS Prices Consumers from 1 January 2027 (PDF, UD.2026.16.10)](https://ocp.ns.nl/caas/v1/media/194530/data/c80e7fbcebb28c610037e54ffb1413bf/ns-price-list-2027-eng.pdf) — 2027 NS Flex prices (Dal Voordeel €6.65, Weekend Vrij €41.50/€45.95, Weekend Vrij 65+ €29.95/€34.40, Dal Vrij €134.00, Dal Vrij 65+ €62.95, Altijd Vrij €418.70, first-class variants €52.50/€56.95/€178.00/€711.80), pre-paid Dal Voordeel €79.80, one-day travel card €69.80/€118.66, dog €3.90, bicycle €8.90, group ticket €40.00 + €4.75, Amsterdam/Holland travel tickets, monthly pass €502.00/€1,256.10, ICE/IC Direct supplement €3.40, IC Direct Altijd Toeslag Vrij €77.95, 2027 2nd-class fare-unit table, €1.70 paper surcharge; the PDF is titled "from 1 January 2027" and predates the postponement — its prices apply from 1 June 2027; checked 31 December 2026.
+- NS, [NS maakt prijs treinkaartje 2027 bekend](https://nieuws.ns.nl/ns-maakt-prijs-treinkaartje-2027-bekend/), 20 October 2026 — average 4.7% rise from 1 January 2027 (postponed to 1 June 2027 on 24 November 2026; inflation, 2026 correction and 2020–2023 catch-up indexation), Railrunner €2.50 unchanged, Kids Vrij free, Dal Voordeel 12–17 free, HSL supplement €3.20 to €3.40, direct Groningen–Rotterdam service via the HSL with supplement machines at Groningen, Assen and Zwolle, PrijsTijd Deals maximum discount 60% to 80% and same-day deals during 2027, OV-fiets €4.80 to €4.95, talks on Nederland Dal Vrij in summer 2027, checked 18 December 2026.
 - NS, [Off-peak hours](https://www.ns.nl/en/travel/how-to-travel-by-train/off-peak-hours) — off-peak weekdays 09:00–16:00 and 18:30–06:30, weekends and public holidays all day, five-minute check-in allowance with travel within 30 minutes, NS Flex first check-in determines discount with maximum 35 minutes between check-out and check-in, discounted tickets require the whole journey off-peak, checked 18 December 2026.
 - NS, [OV-pas](https://www.ns.nl/en/travel/check-in-check-out/ov-pas) — OV-chipkaart being phased out; OV-pas costs €6.00 and is usually free with a subscription (except NS Flex Basis and annual bicycle storage); individual OV-pas at OVpay.nl or travel with a payment card in 2nd class without discount; season-ticket transfers from OV-chipkaart announced around the turn of the year; no balance display on gates; checked 18 December 2026.
 - NS, [Off-peak hours (business Dal subscription)](https://www.ns.nl/en/business/products/subscriptions/dal) — weekend off-peak runs from Friday 18:30 to Monday 04:00, checked 18 December 2026.

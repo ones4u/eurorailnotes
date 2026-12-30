@@ -8,6 +8,12 @@ date: 2026-12-15
 tags: rail passes, eurail, interrail, planning
 ---
 
+## Quick Summary (TL;DR)
+
+- **Eurail is gone: eurail.com now redirects to interrail.com, and the 33-country pass is sold as the Global Pass.** Independent guides date the retirement of the Eurail name worldwide to 10 September 2026; passes bought before then stay valid on their original terms.
+- **Adult 2nd-class prices run from €283 for 4 travel days in one month to €956 for three continuous months** (adult 1st class €367 to €1,242; youth 12–27 €212 to €717; senior 60+ €255 to €860); child passes are free but must be added to an adult, youth (18+) or senior pass before payment.
+- **The pass covers trains in 33 countries plus participating ferries and some public transport — not seat reservations.** High-speed and night trains need a paid reservation, and standard unused passes are refundable (100% within 7 days, 90% after that), with promotions often stricter.
+
 If you search for Eurail passes today, you land on Interrail. That is not a mistake in the search results: eurail.com now redirects to interrail.com, and the 33-country pass that used to carry two different brand names depending on where you lived is sold there as the **Global Pass**. Independent guides date the retirement of the Eurail name worldwide to 10 September 2026, with passes bought before then remaining valid on their original terms.
 
 Here is what actually changed, what the pass covers now, and what it costs.
@@ -84,6 +90,24 @@ Standard passes are refundable or exchangeable if returned **unused**: the pass 
 3. Choose the start date, which sets the validity window.
 4. Add any Child Passes to the same order.
 5. Check the reservation fees for the routes you actually want before paying. If they are high, a shorter pass or a point-to-point ticket may be better — the [cost-per-travel-day calculation](/blog/cost-per-travel-day-rail-pass/) shows where the line sits.
+
+## Frequently Asked Questions
+
+### Can I still buy a Eurail pass in 2026?
+
+No — eurail.com now redirects to interrail.com, and the pass is sold as the **Global Pass**. Independent guides date the retirement of the Eurail name worldwide to **10 September 2026**; passes bought before then remain valid on their original terms. A pass bought in 2026 works the same way for residents and non-residents, apart from the one outbound and one inbound journey rule for residents.
+
+### How much is the Global Pass in 2026?
+
+Adult 2nd class: Flexi 4 days in 1 month **€283**, 5 days €318, 7 days €381, 10 days in 2 months €447, 15 days in 2 months €553; Continuous 15 days **€476**, 22 days €586, 1 month €696, 2 months €826, 3 months **€956**. First class runs from €367 to €1,242; youth (12–27) 2nd class from €212 to €717; senior (60+) from €255 to €860. Promotions can cut these prices.
+
+### What does the pass not include?
+
+Seat reservations on high-speed trains, night trains and popular routes (an extra fee), trams, buses, metros and rental bikes except where a city offers a pass-holder discount, accommodation, airport transfers and food. A route with three reserved legs a day can add more than the pass's daily cost.
+
+### Is the Global Pass refundable?
+
+Standard passes are refundable or exchangeable if returned **unused**: the pass pages state **100% within 7 days and 90% after that**. Promotional passes can be stricter — check the confirmation email for the terms of the pass you bought.
 
 ## What we did not verify
 
