@@ -2,15 +2,23 @@
 title: "BahnCard 25, 50 and 100 in 2026–27: €62.90, €244 or €4,899 — the break-even ticket spend, Probe and youth prices, and what the card does not discount"
 description: "In December 2026 a standard second-class BahnCard 25 costs €62.90, a BahnCard 50 €244 and a BahnCard 100 €4,899 (first class €125, €492 and €7,999). The BahnCard 25 takes 25% off Flexpreis, Sparpreis and Super Sparpreis and breaks even after €251.60 of tickets; the BahnCard 50 takes 50% off Flexpreis but only 25% off Sparpreis, so it needs €976 of Sparpreis or €488 of Flexpreis and only beats the BahnCard 25 after about €724 of Flexpreis. The short-term Probe BahnCard 25 is €19.90 for three months, My BahnCard 25 is €39.90 for under-27s, Senioren BahnCard 25 is €40.90 from 65 and Jugend BahnCard 25 is €7.90 for ages 6–18. The BahnCard 100 includes a free digital Deutschland-Ticket; the BahnCard does not discount the Deutschland-Ticket, Länder-Tickets or the City-Ticket on Sparpreis fares. Here are the full price tables, break-even arithmetic and cancellation rules."
 slug: bahncard-25-50-100-2026-27-prices-break-even-guide
+seo_title: "BahnCard 25, 50 and 100 in 2026–27: prices and break-even"
+seo_desc: "BahnCard 25 €62.90, BahnCard 50 €244, BahnCard 100 €4,899 in 2026–27: break-even spend, Probe, My and Senioren prices and what the card does not discount."
 date: 2026-12-21
 tags: BahnCard, Deutsche Bahn, DB, Germany by train, rail discount card, Deutschland-Ticket, Sparpreis, Flexpreis, 2026, 2027
 ---
+
+## Quick Summary (TL;DR)
+
+- **A second-class BahnCard 25 costs €62.90 for 12 months (first class €125) and gives 25% off Flexpreis, Sparpreis and Super Sparpreis; it breaks even after €251.60 of eligible tickets.** A BahnCard 50 costs €244 (€492 first class) and gives 50% off Flexpreis but only 25% off Sparpreis, so it needs €488 of Flexpreis or €976 of Sparpreis — and it only beats the BahnCard 25 above €724.40 of Flexpreis a year.
+- **The BahnCard 100 costs €4,899 (€7,999 first class) and includes a digital Deutschland-Ticket and 20 free seat reservations.** DB kept BahnCard 25, 50 and 100 prices unchanged for the 2026/27 timetable year.
+- **Cheaper by age or trial: Probe BahnCard 25 €19.90 for 3 months (auto-renews unless cancelled), My BahnCard 25 €39.90 under 27, Senioren BahnCard 25 €40.90 from 65, Jugend BahnCard 25 €7.90 for ages 6–18.** The card does not discount the Deutschland-Ticket, Länder-Tickets or the City-Ticket on Sparpreis fares. Checked 21 December 2026 and re-checked 31 December 2026.
 
 **A standard second-class BahnCard 25 costs €62.90 for 12 months and takes 25% off Flexpreis, Sparpreis and Super Sparpreis tickets. A BahnCard 50 costs €244 and takes 50% off Flexpreis — but only 25% off Sparpreis. A BahnCard 100 costs €4,899 and includes unlimited travel on Deutsche Bahn trains plus a free digital Deutschland-Ticket.** First-class versions are €125, €492 and €7,999.
 
 The arithmetic deciding between them is simple. The **BahnCard 25 breaks even after €251.60** of eligible tickets (25% of that is €62.90). The **BahnCard 50 needs €488 of Flexpreis or €976 of Sparpreis** — and because both cards give the same 25% off Sparpreis, the BahnCard 50 only beats the BahnCard 25 once you buy more than **€724.40 of Flexpreis** in a year.
 
-All prices and conditions were checked on **21 December 2026** on bahn.de: the [BahnCard comparison and conditions tables](https://www.bahn.de/angebot/bahncard/vergleich), [BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25), [BahnCard 50](https://www.bahn.de/angebot/bahncard/bahncard50), [BahnCard 100](https://www.bahn.de/angebot/bahncard/bahncard100/bahncard100), [My BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25/mybahncard25), [Senioren BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25/seniorenbahncard25), the [BahnCard FAQ](https://www.bahn.de/bahnbusiness/faq/pk/angebot/bahncard), the [City-Ticket and BahnCard FAQ](https://www.bahn.de/faq/city-ticket-bc-rabatt) and the [regional offers FAQ](https://www.bahn.de/faq/pk/angebot/regionale-angebote). Prices are in euros.
+All prices and conditions were checked on **21 December 2026** and re-checked on <time datetime="2026-12-31">31 December 2026</time> on bahn.de: the [BahnCard comparison and conditions tables](https://www.bahn.de/angebot/bahncard/vergleich), [BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25), [BahnCard 50](https://www.bahn.de/angebot/bahncard/bahncard50), [BahnCard 100](https://www.bahn.de/angebot/bahncard/bahncard100/bahncard100), [My BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25/mybahncard25), [Senioren BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25/seniorenbahncard25), the [BahnCard FAQ](https://www.bahn.de/bahnbusiness/faq/pk/angebot/bahncard), the [City-Ticket and BahnCard FAQ](https://www.bahn.de/faq/city-ticket-bc-rabatt), the [regional offers FAQ](https://www.bahn.de/faq/pk/angebot/regionale-angebote) and DB's [changes to the 2026/27 timetable](https://www.bahn.de/info/neue-angebote) ("Auch die Preise für die BahnCard 25, 50 und 100 bleiben unverändert"). **Checked 2026-12-31.** Prices are in euros.
 
 For the tickets the card is used on, see our guides to [DB Super Sparpreis, Sparpreis and Flexpreis](/blog/db-super-sparpreis-sparpreis-flexpreis-2026/), the [Deutschland-Ticket](/blog/deutschland-ticket-2026-2027-guide/) and [Länder-Tickets](/blog/germany-laender-tickets-quer-durchs-land-ticket-2026/). For other countries' discount cards, see [Europe's rail discount cards 2026](/blog/europe-rail-discount-cards-2026/) and [Austria's KlimaTicket, Vorteilscard and Sparschiene](/blog/austria-klimaticket-vorteilscard-sparschiene-2026-2027/).
 
@@ -138,16 +146,42 @@ Because both cards give the **same 25% off Sparpreis and Super Sparpreis**, the 
 7. **Remember the City-Ticket rule.** On Sparpreis and Super Sparpreis the City-Ticket is a separate, undiscounted add-on; on Flexpreis it is free.
 8. **Cancel in time and in writing.** BahnCard 25/50 auto-renew; the deadline is 4 weeks before the term ends, and it can be done in your DB account.
 
-## Sources
+## Frequently Asked Questions
 
-- Deutsche Bahn, [BahnCard Vergleich 2026](https://www.bahn.de/angebot/bahncard/vergleich) — standard, youth/student, senior and reduced-rate condition tables; prices; 4-week cancellation; Probe 25/50 auto-renewal; BahnCard 100 example (220 days × €25 = €5,500 vs €4,899, saving €601), checked 21 December 2026.
-- Deutsche Bahn, [BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25) and [BahnCard 25 product page](https://www.bahn.de/angebot/bahncard/bahncard25/bahncard25) — €62.90 / €125, 25% on Flex-, Spar- and Super Sparpreis, validity, auto-renewal, cancellation, ICE/IC/EC, ÖBB Nightjet and local trains, checked 21 December 2026.
-- Deutsche Bahn, [BahnCard 50](https://www.bahn.de/angebot/bahncard/bahncard50) — €244 / €492, 50% Flexpreis and 25% Sparpreis, Probe, My, Senioren and reduced-rate prices, checked 21 December 2026.
-- Deutsche Bahn, [BahnCard 100](https://www.bahn.de/angebot/bahncard/bahncard100/bahncard100) — €4,899 / €7,999, all DB trains and private local railways, included Deutschland-Ticket, 20 / 120 free seat reservations (Probe 5 / 30), ends automatically, digital BahnCard since 14 June 2026, checked 21 December 2026.
-- Deutsche Bahn, [My BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25/mybahncard25) — €39.90 / €81.90, under 27, age rules, transfer to a regular card at 27, cancellation, checked 21 December 2026.
-- Deutsche Bahn, [Senioren BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25/seniorenbahncard25) — €40.90 / €81.90, age 65+, Senioren BahnCard 50 €122 / €241, City-Ticket discount rule, checked 21 December 2026.
-- Deutsche Bahn, [BahnCard FAQ](https://www.bahn.de/bahnbusiness/faq/pk/angebot/bahncard) — BahnCard 25 €62.90/€125, BahnCard 50 €244/€492, BahnCard 100 €4,899/€7,999, My BahnCard 100 €3,199/€5,999, Probe BahnCard 100 €1,459/€2,599, validity, checked 21 December 2026.
-- Deutsche Bahn, [Gilt mein BahnCard Rabatt auch für das City-Ticket?](https://www.bahn.de/faq/city-ticket-bc-rabatt) — no discount on the City-Ticket in Sparpreis and Super Sparpreis; free City-Ticket in Flexpreis, checked 21 December 2026.
-- Deutsche Bahn, [Regionale Angebote FAQ](https://www.bahn.de/faq/pk/angebot/regionale-angebote) — no discount on Länder-Tickets or Quer-durchs-Land-Ticket; no discount on the Deutschland-Ticket; Deutschland-Ticket €63/month, €66.80 from 1 January 2027; BahnCard accepted in Baden-Württemberg-Tarif and Niedersachsentarif, not in VVW; combination of Deutschland-Ticket and BahnCard when booking, checked 21 December 2026.
-- Deutsche Bahn, [Wofür kann ich die BahnCard 50 nutzen?](https://www.bahn.de/faq/wofuer-kann-ich-die-bahncard-50-nutzen) — 50% on Flexpreis, 25% on Super Spar- and Sparpreis within Germany, City-Ticket not discounted, transport association rules vary, checked 21 December 2026.
-- Deutsche Bahn, [BahnCard und Abos FAQ](https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/bahncard_abo) — Deutschland-Ticket in the BahnCard 100, 1st-class use in the local section, checked 21 December 2026.
+### How much does a BahnCard 25 cost in 2026–27?
+
+**€62.90 for 12 months in second class, €125 in first class.** It gives 25% off Flexpreis, Sparpreis and Super Sparpreis within Germany and breaks even after **€251.60** of eligible tickets. It renews automatically unless cancelled in text form 4 weeks before the end of the term.
+
+### Is the BahnCard 50 worth it over the BahnCard 25?
+
+Only if you buy **Flexpreis** tickets. It costs **€244** (€492 first class) and gives 50% off Flexpreis — but only the same 25% off Sparpreis as the BahnCard 25. It needs €488 of Flexpreis (or €976 of Sparpreis) to cover its own price, and it only beats the BahnCard 25 once you spend more than **€724.40** on Flexpreis in a year.
+
+### What does the BahnCard 100 cost and what is included?
+
+**€4,899 second class, €7,999 first class**, for 12 months on all DB trains and many private local railways. It includes a **free digital Deutschland-Ticket** (€66.80 a month from 1 January 2027) and **20 free seat reservations** in second class (120 in first class). It ends automatically — no cancellation needed.
+
+### Does the BahnCard give a discount on the Deutschland-Ticket or Länder-Tickets?
+
+**No.** DB says the Deutschland-Ticket, Länder-Tickets and the Quer-durchs-Land-Ticket get no further BahnCard discount; the BahnCard 100 includes the Deutschland-Ticket instead. The City-Ticket is not discounted on Sparpreis or Super Sparpreis (it is free with a Flexpreis).
+
+### Can I try a BahnCard for a few months?
+
+The **Probe BahnCard 25 costs €19.90 for three months** (€39.90 first class) and breaks even at €79.60 of tickets; the Probe BahnCard 50 is **€76.90** (€152 first class) and the Probe BahnCard 100 **€1,459**. Probe 25 and 50 renew automatically for 12 months at the regular price unless cancelled in text form 4 weeks before the end; the Probe 100 ends automatically.
+
+### What are the BahnCard prices for under-27s and over-65s?
+
+Under 27: **My BahnCard 25 €39.90** (€81.90 first class), **My BahnCard 50 €79.90**. Age 65+: **Senioren BahnCard 25 €40.90**, **Senioren BahnCard 50 €122**. Ages 6–18: **Jugend BahnCard 25 €7.90**, valid in first class too. People with severe disability or full incapacity pay the reduced-rate cards: €40.90 for the 25 and €122 for the 50.
+
+## Sources (re-checked 2026-12-31)
+
+- Deutsche Bahn, [BahnCard Vergleich 2026](https://www.bahn.de/angebot/bahncard/vergleich) — standard, youth/student, senior and reduced-rate condition tables; prices; 4-week cancellation; Probe 25/50 auto-renewal; BahnCard 100 example (220 days × €25 = €5,500 vs €4,899, saving €601), checked 21 December 2026; re-checked 2026-12-31.
+- Deutsche Bahn, [BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25) and [BahnCard 25 product page](https://www.bahn.de/angebot/bahncard/bahncard25/bahncard25) — €62.90 / €125, 25% on Flex-, Spar- and Super Sparpreis, validity, auto-renewal, cancellation, ICE/IC/EC, ÖBB Nightjet and local trains, checked 21 December 2026; re-checked 2026-12-31.
+- Deutsche Bahn, [BahnCard 50](https://www.bahn.de/angebot/bahncard/bahncard50) — €244 / €492, 50% Flexpreis and 25% Sparpreis, Probe, My, Senioren and reduced-rate prices, checked 21 December 2026; re-checked 2026-12-31.
+- Deutsche Bahn, [BahnCard 100](https://www.bahn.de/angebot/bahncard/bahncard100/bahncard100) — €4,899 / €7,999, all DB trains and private local railways, included Deutschland-Ticket, 20 / 120 free seat reservations (Probe 5 / 30), ends automatically, digital BahnCard since 14 June 2026, checked 21 December 2026; re-checked 2026-12-31.
+- Deutsche Bahn, [My BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25/mybahncard25) — €39.90 / €81.90, under 27, age rules, transfer to a regular card at 27, cancellation, checked 21 December 2026; re-checked 2026-12-31.
+- Deutsche Bahn, [Senioren BahnCard 25](https://www.bahn.de/angebot/bahncard/bahncard25/seniorenbahncard25) — €40.90 / €81.90, age 65+, Senioren BahnCard 50 €122 / €241, City-Ticket discount rule, checked 21 December 2026; re-checked 2026-12-31.
+- Deutsche Bahn, [BahnCard FAQ](https://www.bahn.de/bahnbusiness/faq/pk/angebot/bahncard) — BahnCard 25 €62.90/€125, BahnCard 50 €244/€492, BahnCard 100 €4,899/€7,999, My BahnCard 100 €3,199/€5,999, Probe BahnCard 100 €1,459/€2,599, validity, checked 21 December 2026; re-checked 2026-12-31.
+- Deutsche Bahn, [Gilt mein BahnCard Rabatt auch für das City-Ticket?](https://www.bahn.de/faq/city-ticket-bc-rabatt) — no discount on the City-Ticket in Sparpreis and Super Sparpreis; free City-Ticket in Flexpreis, checked 21 December 2026; re-checked 2026-12-31.
+- Deutsche Bahn, [Regionale Angebote FAQ](https://www.bahn.de/faq/pk/angebot/regionale-angebote) — no discount on Länder-Tickets or Quer-durchs-Land-Ticket; no discount on the Deutschland-Ticket; Deutschland-Ticket €63/month, €66.80 from 1 January 2027; BahnCard accepted in Baden-Württemberg-Tarif and Niedersachsentarif, not in VVW; combination of Deutschland-Ticket and BahnCard when booking, checked 21 December 2026; re-checked 2026-12-31.
+- Deutsche Bahn, [Wofür kann ich die BahnCard 50 nutzen?](https://www.bahn.de/faq/wofuer-kann-ich-die-bahncard-50-nutzen) — 50% on Flexpreis, 25% on Super Spar- and Sparpreis within Germany, City-Ticket not discounted, transport association rules vary, checked 21 December 2026; re-checked 2026-12-31.
+- Deutsche Bahn, [BahnCard und Abos FAQ](https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/bahncard_abo) — Deutschland-Ticket in the BahnCard 100, 1st-class use in the local section, checked 21 December 2026; re-checked 2026-12-31.
