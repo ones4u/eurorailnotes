@@ -8,6 +8,12 @@ date: 2026-12-19
 tags: Paris, Navigo, Île-de-France Mobilités, transit fares, 2027
 ---
 
+## Quick Summary (TL;DR)
+
+- **From 1 January 2027 Paris fares rise by an average of 2.8%: a métro-train-RER single costs €2.60 (was €2.55), a bus-tram single €2.10 (was €2.05), Navigo Jour €12.60 (was €12.30), Navigo Semaine €33.40 (was €32.40), Navigo Mois €93.40 (was €90.80) and the airport ticket €14.90 (was €14.00).**
+- **A new €3.40 bank-card single for the métro-train-RER is 80 cents more than the same €2.60 ticket on a Navigo Easy card or a phone — do not tap a bank card at a métro or RER gate in 2027.** The airport ticket by bank card stays at €14.90.
+- **Break-evens: Navigo Jour (€12.60) beats singles from 5 métro/RER trips a day, Navigo Semaine (€33.40, Monday to Sunday) from 13 singles, and Navigo Mois (€93.40) from 36 singles.** Paris Visite (5 days €80.20) only wins when the trip includes two airport trips and does not fall inside a Monday–Sunday week. Checked 19 December 2026; 2027 fares re-checked 31 December 2026.
+
 Paris public transport has two price lists in force within a fortnight of each other. The **2026** fares set by Île-de-France Mobilités apply until **31 December 2026**. The **2027** fares, published on **9 December 2026**, take effect on **1 January 2027** and raise fares by an average of **2.8%** — the ceiling of "inflation + 1%" agreed with the State in 2023. In 2026 the rise was 2.3%.
 
 The singles stay simple: one flat fare for the whole region. From 1 January 2027, a **métro-train-RER single costs €2.60** (up 5 cents from €2.55) and a **bus-tram single €2.10** (up 5 cents from €2.05), anywhere in Île-de-France outside the airport stations. What is new in 2027 is a **€3.40 bank-card single for the métro-train-RER** — 80 cents more than the same ticket on a Navigo Easy card or a phone.
@@ -195,6 +201,28 @@ Imagine R is the biggest saving in the system: at **€404.10** in 2027 it is **
 The 2027 fare table lists a separate line: **Ticket Métro-Train-RER par carte bancaire — €3.40**. That is **80 cents (30.8%) more** than the €2.60 ticket bought on a Navigo Easy card or a smartphone, and there is no equivalent line in the 2026 table. The airport ticket by bank card stays at €14.90 — the same as on Navigo Easy or phone.
 
 The practical rule for 2027: **do not tap a bank card at a métro or RER gate for a single journey.** Buy the €2.60 ticket in the Île-de-France Mobilités app (or load it on a €2 Navigo Easy card) and validate with the phone or card instead. The same advice applies to a family: one Navigo Easy card can hold up to 20 tickets, though it cannot be used by two people on the same journey.
+
+## Frequently Asked Questions
+
+### How much is a Paris métro ticket in 2027?
+
+From **1 January 2027** a single **Ticket Métro-Train-RER costs €2.60** (reduced €1.30) anywhere in Île-de-France except the airport stations, and a **Ticket Bus-Tram €2.10** (reduced €1.05). A métro-train-RER single **paid by tapping a bank card costs €3.40** — 80 cents more. The airport ticket (CDG by RER B, Orly by métro 14 or Orlyval) is **€14.90** (reduced €7.45).
+
+### Is the Navigo Jour pass worth it in 2027?
+
+**Navigo Jour is €12.60** and is valid 00:00–24:00 the same day in all zones **except the airports**. It beats singles from **5 métro-train-RER trips** (5 × €2.60 = €13.00) or **6 bus-tram trips** (€12.60). A day that includes Charles de Gaulle or Orly needs the €14.90 airport ticket on top.
+
+### How much is Navigo Semaine and when is it valid?
+
+**Navigo Semaine all zones is €33.40 from 1 January 2027** (€32.40 in 2026) and always runs **Monday 00:00 to Sunday 24:00**, whatever day you buy it. It includes CDG and Orly airport journeys (not Orlyval) and pays off from **13 single trips** (13 × €2.60 = €33.80).
+
+### What is the cheapest ticket from CDG or Orly airport?
+
+The **Ticket Paris Région ↔ Aéroports** costs **€14.90** in 2027 (reduced €7.45) and covers CDG on RER B, Orly on métro line 14 or Orlyval. It is included in **Navigo Semaine, Mois and Annuel** and **Paris Visite**, but not in **Navigo Jour**. Navigo Liberté+ charges airport trips at €14.90, not at the €2.10 métro rate.
+
+### What should I buy for a week in Paris in 2027?
+
+If your trip covers a **full Monday–Sunday**, buy **Navigo Semaine all zones (€33.40)** — it includes both airport journeys and saves €59.40 against five Navigo Jour days plus two airport tickets. Outside a Monday–Sunday week, use **Navigo Jour (€12.60)** on days with 5+ métro/RER trips, **Paris Visite 5 days (€80.20)** only with two airport trips, or **Navigo Liberté+** at €2.10 a métro trip and €1.70 a bus trip (20% off singles, daily cap at the Navigo Jour price).
 
 ## Sources
 
