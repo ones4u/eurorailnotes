@@ -8,6 +8,12 @@ date: 2026-12-17
 tags: night trains, rail passes, fares
 ---
 
+## Quick Summary (TL;DR)
+
+- **ÖBB Nightjet's 2027 Sparschiene fares start at €34.90 for a seat, €54.90 for a couchette berth or a Mini Cabin, and €89.90 for a sleeper.** They are "from" prices on dynamic trains: the cheapest berths sell first, and the same cabin costs more as the departure fills. Nightjet 2027 sales opened on 8 September 2026 with a 360-day window, against 180 days for other ÖBB tickets.
+- **European Sleeper's shared Classic berth starts at €49.99 and a private Classic compartment (up to 5 people) at €179.99, with seats from €39 and sleepers from €109 on the Brussels–Amsterdam–Berlin route.** Its three routes (Brussels–Berlin–Prague, Paris–Berlin and Brussels–Milan) run three nights a week in each direction.
+- **A rail pass covers the fare but not the bed.** Reservations are compulsory on night trains, and Interrail's Nightjet reservation ranges (June 2026) run from **€4.90–€24.90 for a seat and €19.90–€64.90 for a 6-berth couchette to €29.90–€94.90 for a 4-berth couchette or Mini Cabin and up to €624.90 for a single sleeper Plus** — a €94.90 reservation can cost more than the €54.90 cash fare for the same berth. Re-checked on 1 January 2027: ÖBB and Interrail prices were unchanged. **Checked 2027-01-01.**
+
 The 2027 timetable began on **13 December 2026**, and ÖBB opened Nightjet sales for it early and far: bookings for the new timetable year have been open since 8 September 2026, with the presale window extended to **360 days** — against 180 days for ÖBB's other tickets.
 
 The fares that accompanied that opening are the cheapest Nightjet prices of the year, because they are Sparschiene fares, the restricted early-booking tier. For the 2027 timetable they start at:
@@ -21,7 +27,7 @@ The fares that accompanied that opening are the cheapest Nightjet prices of the 
 
 Every one of those is a **from** price. Nightjet fares are dynamic: the cheapest berths on a given train sell first, and the same cabin costs more as the departure fills. A Friday in July and a Tuesday in February are not the same product at the same price.
 
-What follows is what each category includes, what the second operator on these routes charges, what a rail pass holder still owes in reservations, and the arithmetic that decides whether the bed is worth €20 over the seat. Figures are from ÖBB, Interrail and European Sleeper, checked on **17 December 2026**.
+What follows is what each category includes, what the second operator on these routes charges, what a rail pass holder still owes in reservations, and the arithmetic that decides whether the bed is worth €20 over the seat. Figures are from ÖBB, Interrail and European Sleeper, checked on **17 December 2026** and re-checked on <time datetime="2027-01-01">1 January 2027</time>, when the ÖBB press release, Interrail's fee table and European Sleeper's route page still showed the prices below. **Checked 2027-01-01.**
 
 ## What the extra €20 buys
 
@@ -99,11 +105,39 @@ One exception: on the Zürich–Hamburg, Zürich–Berlin and Zürich–Amsterda
 
 It does not compare punctuality, cleanliness or the age of the rolling stock — the new-generation Nightjets with Mini Cabins and en-suite Comfort Plus cabins run on some routes and not others, and the difference is larger than the fare table suggests. It does not cover EuroNight trains run by other operators, car and motorbike transport, or the Eurail pass rules for non-European residents. ÖBB has also warned that 2027 timetable data was still being finalised when sales opened, so departure times and even some routes may change before you travel.
 
+## Frequently Asked Questions
+
+### How much does a Nightjet ticket cost for 2027?
+
+From **€34.90 for a seat**, **€54.90 for a couchette berth or a Mini Cabin** and **€89.90 for a sleeper** (Sparschiene, the restricted early-booking fare). These are "from" prices and Nightjet fares are dynamic — the cheapest berths sell first and the same cabin costs more as the train fills. The couchette and Mini Cabin prices include the reservation, bedding, mineral water and breakfast; the sleeper includes a made-up bed, washbasin, towels, lounge access and breakfast.
+
+### Is a seat reservation included in a night train ticket?
+
+**Yes for cash tickets.** A Nightjet Sparschiene ticket includes the berth or seat, and reservations are compulsory on night trains. Pass holders, however, pay the reservation separately on top of the pass — see below.
+
+### How much do Interrail or Eurail pass holders pay on Nightjet?
+
+Interrail's published ranges (status June 2026): seat **€4.90–€24.90**; 6-berth couchette **€19.90–€64.90**; 4-berth couchette or Mini Cabin **€29.90–€94.90**; 3-berth sleeper €59.90–€184.90; double sleeper €69.90–€224.90; single sleeper €114.90–€479.90 per cabin; Plus cabins €79.90–€624.90. On the Zürich–Hamburg, Zürich–Berlin and Zürich–Amsterdam routes the DB seating carriage does not require a reservation.
+
+### How much is European Sleeper?
+
+Shared **Classic berth from €49.99** per person, **private Classic compartment from €179.99** (up to 5 people); Budget seats start below Classic, with seats from €39 and sleepers from €109 on the Brussels–Amsterdam–Berlin route; Comfort Standard and Comfort Plus cost more. It runs three nights a week in each direction: Brussels–Berlin–Prague on Monday, Wednesday and Friday (return Tuesday, Thursday and Sunday), Paris–Berlin on Tuesday, Thursday and Sunday, and Brussels–Milan three times a week.
+
+### How far ahead can I book a 2027 night train?
+
+ÖBB Nightjet sales opened on **8 September 2026** for the 2027 timetable (from 13 December 2026), with the presale window extended to **360 days** — other ÖBB tickets remain at 180 days. European Sleeper opens sales in blocks rather than one rolling window, so check its route page for how far ahead your date is on sale.
+
+### Can I take a dog or a bike on European Sleeper?
+
+Dogs and cats are allowed **only in a private compartment**, at a surcharge of **€29.99 per animal** for extra cleaning; other pets are not allowed. European Sleeper's page on 1 January 2027 says bike transport cannot be booked. On Nightjet, pets are allowed in couchettes, sleepers and seats but not in Mini Cabins.
+
 ## Sources
+
+Re-checked 2027-01-01: the ÖBB press release and Interrail's night-train fee table still showed the same fares and reservation ranges; European Sleeper's Brussels–Berlin–Prague page still showed Classic shared from €49.99 and private from €179.99, and added the €29.99 per-animal dog/cat charge for private compartments.
 
 - ÖBB, [Nightjet: advance sale for the 2027 timetable year opens](https://presse-oebb.at/news-oebb-nightjet-vorverkauf-fuer-fahrplanjahr-2027-startet?id=247335&l=deutsch&menueid=27022) — presale from 8 September 2026, 360-day window against 180 days for other ÖBB tickets, Sparschiene from €34.90 in the seating car, €54.90 in the couchette and Mini Cabin, €89.90 in the sleeper, 2027 timetable from 13 December 2026, timetables still subject to change, checked 17 December 2026.
 - ÖBB Nightjet, [Nightjet folder 2026/2027](https://www.nightjet.com/dam/jcr%3A1534a8e6-8af6-44f6-8881-3d8e7dfbb9f3/nightjet-folder-2026-englisch.pdf) — comfort categories, what the couchette, Mini Cabin and sleeper ticket prices include, the seating compartment bookable privately for up to three people, dated November 2026, checked 17 December 2026.
 - ÖBB Nightjet, [Couchette & Mini Cabin](https://www.nightjet.com/de/komfortkategorien/liegewagen) — 4- to 6-berth compartments, ladies-only compartments, private compartments, Mini Cabin dimensions of 190 × 63.5 × 90 cm, connecting cabins, children from 10 and no animals, checked 17 December 2026.
 - Interrail, [Night train fees in Europe](https://www.interrail.com/en/book-reservations/reservation-fees/night-train-reservation-fees) — compulsory reservations on all night trains, Nightjet reservation ranges by accommodation type as of June 2026, no reservation required in the DB seating carriage on the Zürich–Hamburg, Zürich–Berlin and Zürich–Amsterdam routes, checked 17 December 2026.
-- European Sleeper, [Night train Brussels to Berlin and Prague](https://www.europeansleeper.eu/night-train-brussels-berlin-prague) — Monday, Wednesday and Friday departures, Classic shared compartments from €49.99, private compartments from €179.99, women-only compartments, checked 17 December 2026.
+- European Sleeper, [Night train Brussels to Berlin and Prague](https://www.europeansleeper.eu/night-train-brussels-berlin-prague) — Monday, Wednesday and Friday departures, Classic shared compartments from €49.99, private compartments from €179.99, women-only compartments, dogs and cats only in private compartments at €29.99 per animal, checked 17 December 2026, re-checked 1 January 2027.
 - European Sleeper route pages and NS International, [European Sleeper](https://www.nsinternational.com/en/trains/nighttrain/european-sleeper) — Paris–Berlin on Tuesday, Thursday and Sunday, Brussels–Milan three times a week, Class and Comfort class descriptions, seats from €39 and sleepers from €109 on the Brussels–Amsterdam–Berlin route, checked 17 December 2026.
