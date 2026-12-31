@@ -8,6 +8,12 @@ date: 2026-12-18
 tags: uk trains, fares, advance tickets, refunds, national rail
 ---
 
+## Quick Summary (TL;DR)
+
+- **Advance is the cheap single tied to one date and train: up to 12 weeks ahead, half a million tickets under £10 released weekly, changed for £10 a ticket plus any fare difference, not refundable and no break of journey.** Off-Peak and Super Off-Peak can be bought any time and travel at off-peak hours from **09:30** in cities and large towns (09:00 elsewhere), all day at weekends, with returns valid a month. Anytime travels on any permitted train at any time and allows breaks of journey, with outward valid 5 days and the return a month on returns.
+- **Since 1 April 2026 the refund rule for Anytime, Off-Peak, Day Travelcard, Rover and Ranger tickets is much tighter: you must claim by 23:59 the day before the ticket becomes valid, and only if your train was delayed or cancelled or an exceptional circumstance stopped you travelling.** The old 28-day post-travel refund is gone; a ticket bought on the day is not refundable; the rule follows the purchase date, not the travel date; Advance and Season tickets are unaffected.
+- **The £5 admin fee still exists for cancelling a flexible ticket before it is valid, and Delay Repay still applies when you travel and arrive late.** Railcards take one third off Standard Class Off-Peak and Super Off-Peak fares; children aged 5–15 and 16-17 Savers get 50% off (time restrictions and minimum fares apply). Checked 18 December 2026; rules re-checked against National Rail's Refunds Change page and the National Rail Conditions of Travel 2026 on 31 December 2026, unchanged.
+
 A British train ticket is not one product. On the same route, at the same hour, there can be an **Advance** for a price, an **Off-Peak** for more, and an **Anytime** for several times more — and the differences between them are not comfort or speed, but what happens when your plans move.
 
 Since **1 April 2026** the gap between them has narrowed in a way that is easy to miss: the refund rules for Anytime, Off-Peak, Day Travelcards, Rover and Ranger tickets were rewritten, and the old habit of claiming a refund up to 28 days after travel is gone. This is what each ticket buys now, from National Rail's own ticket pages and the Conditions of Travel in force today, checked **18 December 2026**.
@@ -106,7 +112,33 @@ The practical rule: if you cannot name the train, do not buy the Advance. If you
 - **Anytime**: no clock, breaks of journey allowed, outward valid 5 days and return a month on returns — and the most expensive way to travel.
 - **From 1 April 2026**: no more refunds 28 days after travel for Anytime and Off-Peak tickets; claims by 23:59 the day before, for disruption or exceptional circumstances only.
 
-## Sources
+## Frequently Asked Questions
+
+### What is the difference between an Advance, an Off-Peak and an Anytime ticket?
+
+**Advance** is a single train at a single time, bought in advance, cheap but locked; **Off-Peak / Super Off-Peak** can be bought any time and travel on permitted trains outside peak hours (from 09:30 in cities and large towns, 09:00 elsewhere, all day at weekends); **Anytime** travels on any permitted train at any time and is the most expensive. Returns are valid a month on Off-Peak and Anytime.
+
+### How much does it cost to change an Advance ticket?
+
+**£10 per ticket plus the fare difference** to the new train, and you can do it up to the moment the journey is due to begin. The same £10 applies from one Advance to the next; the risk is the fare difference when the cheap allocation has sold out.
+
+### Can I get a refund on an Off-Peak or Anytime ticket if I do not travel?
+
+Since **1 April 2026**, you must request the refund by **23:59 the day before the ticket becomes valid**, and only if your train was delayed or cancelled or an exceptional circumstance stopped you travelling. The previous practice of claiming up to 28 days after travel has ended. A ticket bought on the day of travel is not refundable unless there is disruption.
+
+### Do the new refund rules apply to Advance tickets?
+
+No — Advance and Season tickets have their own rules and were not changed on 1 April 2026. Advance tickets are not refundable except when the train is delayed or cancelled and you choose not to travel; Season tickets have their own refund and Delay Repay arrangements.
+
+### Is the 09:30 off-peak rule the same everywhere?
+
+No. Off-Peak starts at **09:30 Monday to Friday in cities and large towns** and at **09:00 everywhere else**, with weekends and bank holidays off-peak all day — but the Restriction Code printed on the ticket decides, and evening restrictions are common on long-distance routes out of London, Birmingham and Manchester.
+
+### How long is an Anytime ticket valid?
+
+An **Anytime Single** is valid for travel within **2 days** of the date shown; an **Anytime Return** has an outward journey valid **5 days** and a return valid **1 month**. Anytime Day Singles and Returns are valid on the date shown only. Breaking your journey is allowed at any point, more than once.
+
+## Sources (re-checked 2026-12-31)
 
 - National Rail, [Buying a train ticket](https://www.nationalrail.co.uk/tickets-railcards-and-offers/buying-a-ticket/) — Advance, Off-Peak, Super Off-Peak and Anytime as the main ticket types, buying earlier is cheaper, off-peak hours from 09:30 in cities and large towns and 09:00 elsewhere with weekends and bank holidays off-peak all day, checked 18 December 2026.
 - National Rail, [Advance tickets](https://www.nationalrail.co.uk/tickets-railcards-and-offers/ticket-types/advance-tickets/) — half a million Advance tickets under £10 released weekly, valid only on the date and train specified, single journeys only, up to 12 weeks ahead and sometimes until 10 minutes before departure, £10 to change plus any fare difference, non-refundable unless the train is delayed or cancelled and you choose not to travel, checked 18 December 2026.
@@ -114,3 +146,4 @@ The practical rule: if you cannot name the train, do not buy the Advance. If you
 - National Rail, [Changing, cancelling and getting a refund for tickets](https://www.nationalrail.co.uk/tickets-railcards-and-offers/buying-a-ticket/changing-cancelling-and-getting-a-refund-for-tickets/) — Advance changes up to departure with a £10 fee per ticket and fare difference, no refunds on Advance tickets, Off-Peak and Anytime refunds until 23:59 the day before with an admin fee of no more than £5, Anytime Single valid 2 days, Anytime Return outward 5 days and return 1 month, refund conditions changing from 1 April 2026, checked 18 December 2026.
 - National Rail, [Breaking your journey](https://www.nationalrail.co.uk/tickets-railcards-and-offers/buying-a-ticket/breaking-your-journey/) — no break of journey on Advance tickets except to change trains, usually allowed on Off-Peak and Super Off-Peak, allowed at any point and more than once on Anytime tickets, Section 16 of the National Rail Conditions of Travel, checked 18 December 2026.
 - National Rail, [Refunds Change](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/refunds-change/) — from 1 April 2026 refunds on Anytime, Off-Peak, Day Travelcards, Rover and Ranger tickets must be requested by 23:59 the day before validity and only where the train was delayed or cancelled or an exceptional circumstance prevented travel, the 28-day post-travel practice ended, rule follows purchase date, applies to all retailers, Advance and Season tickets unaffected, Delay Repay unaffected, checked 18 December 2026.
+- Re-checked on 31 December 2026: National Rail, [Refunds Change](https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/refunds-change/) and the [National Rail Conditions of Travel from 1 April 2026](https://assets.nationalrail.co.uk/e8xgegruud3g/217USO6GPDMxJmB4YAJLRi/f103a3edc5f39a0a27832dbeeb53863e/National_Rail_Conditions_of_Travel_2026.pdf) — Condition 29 (refund requests before the ticket becomes valid, 23:59 the day before; exceptional circumstances only after that; admin charge up to £5 per ticket, £10 for Season tickets) and Condition 30 (full refund with no admin fee where the train is cancelled, delayed, rescheduled or the reservation is not honoured) confirmed unchanged; Office of Rail and Road, [Know your rail rights](https://www.orr.gov.uk/rail/passengers/information/know-your-rail-rights) — tickets bought on or after 1 April 2026: refund until 23:59 the day before validity, admin fee up to £5, no fee where the reason is cancellation or disruption; checked 2026-12-31.
