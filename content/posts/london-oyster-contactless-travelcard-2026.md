@@ -8,6 +8,12 @@ date: 2026-12-18
 tags: london, oyster, contactless, travelcard, tfl, fares, commuting
 ---
 
+## Quick Summary (TL;DR)
+
+- **Adult contactless and Oyster pay the same pay-as-you-go fares and the same daily and Monday-to-Sunday weekly caps — in Zones 1–2 the daily cap is £8.90 and the weekly cap £44.70, the same as a 7-day Travelcard.** What separates them is the **£10.50 non-refundable Oyster card fee**, the Railcard discount that only Oyster can carry (up to a third off off-peak fares and off-peak daily caps), and the Monthly and Annual Travelcards that contactless cannot hold.
+- **Five weekday commutes in Zones 1–2 cost £44.50 in daily caps — 20p below the £44.70 weekly cap — so the weekly cap starts to matter only with a sixth journey in the week.** The real saving is the Monthly Travelcard at £171.70 or the Annual at £1,788: the annual card saves £536.40 a year against 52 weekly caps and £272.40 against 12 monthly Travelcards.
+- **Bus and tram fares rose on 1 November 2026: £1.85 a single (with the Hopper fare giving unlimited changes within an hour), £5.55 daily cap, £26.10 weekly cap, £6.40 One Day pass and £1,044 Annual Bus & Tram Pass.** Tap in and out with the same card or device every time — mixing a phone and a bank card means two separate travellers who never reach the cap. For the wider network, see our guides to [UK Railcards break-even 2026](https://eurorailnotes.com/blog/uk-railcards-break-even-2026/), [UK train fares: advance, off-peak and anytime](https://eurorailnotes.com/blog/uk-train-fares-advance-off-peak-anytime-2026/) and [UK split ticketing](https://eurorailnotes.com/blog/uk-split-ticketing-2026-trainsplit-split-my-fare-fees/). Checked 18 December 2026; fares, caps and Travelcard prices re-checked against TfL's adult-fares table and bus and tram fares page on 31 December 2026.
+
 London has three ways to pay for the Tube, buses, DLR, Elizabeth line and most National Rail services in Zones 1–9: a **contactless card or phone**, an **Oyster card**, or a **Travelcard**. They are not three different fares. For an adult, contactless and Oyster charge exactly the same pay-as-you-go prices, and both stop charging once you hit a daily cap or a Monday-to-Sunday weekly cap.
 
 What separates them is everything around the fare: the **£10.50 Oyster card fee** (non-refundable), the Railcard discount that can only be loaded onto Oyster, and the monthly and annual Travelcards that only exist as Travelcards. And the caps themselves are set at levels where **five weekday commutes finish 10p to 20p short of the weekly cap** in several zone bands — a rounding quirk worth understanding before you buy anything.
@@ -153,6 +159,32 @@ The Oyster card fee rose from £10 to **£10.50 on 1 March 2026** and is not ref
 5. **Unsure whether the weekly cap will be hit?** It costs nothing to find out — the cap applies automatically to whichever card or device you keep using.
 
 This guide covers adult pay-as-you-go and Travelcard fares in London Zones 1–9 only. It does not cover National Rail fares outside London, Santander Cycles, taxis, river services or the IFS Cloud Cable Car, and it does not calculate a personal journey. TfL fares usually change in March, and the bus and tram fare changed in November 2026, so check TfL's own pages before relying on a figure for a later date.
+
+## Frequently Asked Questions
+
+### Is contactless cheaper than Oyster in London?
+
+For an adult paying full fare they charge **the same pay-as-you-go prices and the same daily and weekly caps**. Contactless costs nothing to start; an Oyster card costs **£10.50** (non-refundable). Oyster wins if you have a National Railcard to load (up to 1/3 off off-peak fares and off-peak daily caps), if you want a **Monthly or Annual Travelcard** (contactless has neither), or if you want to lend the card — an Oyster holding only pay-as-you-go credit can be handed to someone else.
+
+### What is the weekly cap in London in 2026?
+
+The Monday-to-Sunday weekly cap is **£44.70 in Zones 1–2** (the same as a 7-day Travelcard), **£52.50 in Zones 1–3**, **£64.20 in Zones 1–4**, **£76.40 in Zones 1–5**, **£81.60 in Zones 1–6** and **£116.40 in Zones 1–9**. The daily cap in Zones 1–2 is **£8.90**. Five weekday commutes in Zones 1–2 cost £44.50 in daily caps — 20p below the weekly cap — so the weekly cap only bites once you make a sixth journey.
+
+### Is an Annual Travelcard worth it?
+
+In Zones 1–2 the **Annual Travelcard is £1,788** — £149 a month — against **£2,060.40** for 12 Monthly Travelcards (£171.70 each) and **£2,324.40** for 52 weekly caps (£44.70 each). That is a saving of **£536.40 (23.1%)** against weekly capping and £272.40 against monthly Travelcards. The same proportions hold in every band: in Zones 1–6 the annual card is £3,264 against £4,243.20 of weekly caps. None of it is available on contactless.
+
+### How much is the bus fare in London in 2026?
+
+Since **1 November 2026** the adult pay-as-you-go bus and tram single is **£1.85**, with the **Hopper fare** giving unlimited bus and tram journeys within one hour of first touching in for £1.85. The bus and tram **daily cap is £5.55** (three singles), the **weekly cap £26.10**, the 7 Day Bus & Tram Pass £26.10, the Monthly Pass £100.30, the Annual Pass £1,044 and the One Day Bus & Tram Pass £6.40.
+
+### Can I use a Railcard on contactless?
+
+No. A National Railcard discount can be loaded onto **Oyster only** — up to a third off off-peak pay-as-you-go fares and off-peak daily caps. Eligible cards include the 16-25, 26-30, Senior, HM Forces, Veterans and Disabled Persons Railcards; the 16-17 Saver, Two Together, Family & Friends and Network Railcards cannot be added. Take the Railcard to a Tube station or Oyster Ticket Stop to add it — it cannot be done online.
+
+### How much is an Oyster card, and can you get the fee back?
+
+The Oyster card fee rose from £10 to **£10.50 on 1 March 2026** and is **not refundable**; unused pay-as-you-go credit is refundable. An Oyster can hold up to £90 of credit, with auto top-up of £10, £20 or £40 when the balance falls below £20. A Visitor Oyster also costs £10.50 plus postage and comes pre-loaded with £10 to £50.
 
 ## Sources
 
