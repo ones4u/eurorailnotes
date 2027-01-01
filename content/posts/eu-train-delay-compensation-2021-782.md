@@ -8,9 +8,15 @@ date: 2026-12-17
 tags: rail passenger rights, delays, Europe
 ---
 
+## Quick Summary (TL;DR)
+
+- **EU Regulation 2021/782 starts your rights when you are due at your final destination 60 minutes or more late.** You can then choose a refund of the ticket within 30 days, re-routing at the earliest opportunity, or re-routing at a later date — and arriving late still earns compensation: **25% of the ticket price for 60–119 minutes late and 50% for 120 minutes or more**, paid within one month of your request.
+- **The 100-minute rule is the one to know: if the operator has not told you about re-routing options within 100 minutes of the scheduled departure of your delayed or cancelled train, you can arrange your own rail, coach or bus replacement and claim the reasonable cost back.** From 60 minutes you are also entitled to meals and refreshments and, where a stay is necessary, a hotel plus transport to it — even when the delay does not attract compensation.
+- **Strikes by the operator's own staff are not "extraordinary circumstances", so compensation is still due.** The deadlines are tight: complain to the operator within **3 months**, it must reply within **1 month** (up to 3 in justified cases), and you can escalate to the national enforcement body within 3 months of its rejection or if it never replies. Checked against the European Commission, EUR-Lex and the Commission's claim form on 1 January 2027. **Checked 2027-01-01.**
+
 A delayed train in Europe is not a matter of the operator's goodwill. **Regulation (EU) 2021/782** sets a common floor of rights across EU rail journeys, and it is more specific than most passengers realise: a fixed compensation scale, a duty to feed and house you, a rule that lets you abandon the operator's plan after 100 minutes, and a complaints timetable that runs out quickly.
 
-This guide covers what the regulation gives you, in the order a disrupted journey actually happens. It reflects the European Commission's own guidance, last checked on 15 September 2026, and the regulation as published. It is general information, not legal advice on your ticket.
+This guide covers what the regulation gives you, in the order a disrupted journey actually happens. It reflects the European Commission's own guidance, re-checked on 1 January 2027 (the Commission's page was last checked by it on 15 September 2026), and the regulation as published. It is general information, not legal advice on your ticket.
 
 ## The threshold: 60 minutes at your final destination
 
@@ -87,6 +93,32 @@ The national body to approach is the one that licensed the operator, and it issu
 - **It does not automatically cover journeys to or from the UK.** If your trip starts or ends outside the EU, exemptions can apply and the operator's own conditions may take over. Check the conditions before you rely on the EU scale, particularly on London routes.
 - **It does not remove local rules that are more generous.** Several countries and operators pay more than the minimum — check the operator's passenger charter.
 
+## Frequently Asked Questions
+
+### How much compensation do I get for a delayed train in the EU?
+
+**25% of the ticket price** if you arrive at your final destination 60–119 minutes late, and **50%** if you arrive 120 minutes or more late, under Regulation (EU) 2021/782. Nothing is paid below 60 minutes. The operator must pay within one month of your request, and you must claim — compensation is not automatic.
+
+### What is the 100-minute rule?
+
+If the railway company has not informed you of available re-routing options within **100 minutes of the scheduled departure** of your delayed or cancelled train, you may arrange your own alternative transport (rail, coach or bus) without its agreement and have the necessary, appropriate and reasonable costs reimbursed. Keep the receipts and photograph the departure board and delay notice.
+
+### Can I claim if the delay was caused by a strike?
+
+If it was a **staff strike by the operator's own employees**, yes — the Commission says staff strikes are not extraordinary circumstances, so compensation is still due. Extraordinary circumstances that excuse compensation are events the operator could not prevent even with reasonable measures: extreme weather, natural disasters or a pandemic, and third-party conduct such as people on the tracks, cable theft, on-board emergencies, law enforcement activity, sabotage or terrorism. Assistance (meals, accommodation) is owed even then.
+
+### What am I entitled to while waiting for a delayed train?
+
+From **60 minutes** of delay at departure or arrival you are entitled to **meals and refreshments proportionate to the waiting time**, and to **hotel accommodation where a stay is necessary**, including transport between the station and the hotel. Keep every receipt; ask the operator's staff for written confirmation of what is offered.
+
+### What are the deadlines and how do I complain?
+
+Complain to the railway company within **3 months** of the incident. It must give a reasoned reply within **1 month** (up to 3 months in justified cases). If it rejects your claim or does not reply, you can complain to the national enforcement body of the country that licensed the operator within **3 months** of the rejection (or of the missed reply); its procedure generally takes 3 months, or 6 for complex cases, and it issues a non-binding opinion. You can also use alternative dispute resolution (EU residents), the European Small Claims procedure or the courts. Use the EU-wide claim form and keep the reference.
+
+### Does the regulation cover my train?
+
+It applies to rail journeys in the EU, but EU countries can exempt urban, suburban, regional, domestic long-distance and heritage services, as well as international trains to non-EU countries where most of the journey is outside the EU. Cross-border journeys between EU countries cannot be exempted. Journeys to or from the UK can fall under exemptions or the operator's own conditions — check before you rely on the EU scale.
+
 ## What to do when it happens
 
 1. **Get evidence at the station**: the departure board, the delay announcement, the ticket, and a screenshot of the arrival time.
@@ -97,7 +129,7 @@ The national body to approach is the one that licensed the operator, and it issu
 
 ## Sources
 
-- European Commission, [Rail passenger rights](https://europa.eu/youreurope/citizens/travel/passenger-rights/rail/index_en.htm) — 60-minute threshold, refund and re-routing options, assistance, 100-minute rule, 25%/50% compensation, extraordinary circumstances and the strike exclusion, through-tickets, complaint deadlines, exemptions, checked 17 December 2026 (page last checked by the Commission 15 September 2026).
-- European Commission, [Rail passenger rights: FAQs](https://europa.eu/youreurope/citizens/travel/passenger-rights/rail/faq/index_en.htm) — no compensation below 60 minutes, passes and cumulative delays, single-booking vendor reimbursement plus 75%, bicycles, checked 17 December 2026.
-- EUR-Lex, [Regulation (EU) 2021/782 on rail passengers' rights and obligations](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0782) — the regulation itself, checked 17 December 2026.
-- European Commission, [EU-wide rail reimbursement and compensation claim form](https://europa.eu/youreurope/citizens/files/forms/reimbursement-compensation-railway/reimbursement-form_en.pdf) — the form referred to in the guidance, checked 17 December 2026.
+- European Commission, [Rail passenger rights](https://europa.eu/youreurope/citizens/travel/passenger-rights/rail/index_en.htm) — 60-minute threshold, refund and re-routing options, assistance, 100-minute rule, 25%/50% compensation, extraordinary circumstances and the strike exclusion, through-tickets, complaint deadlines, exemptions, checked 1 January 2027 (page last checked by the Commission 15 September 2026).
+- European Commission, [Rail passenger rights: FAQs](https://europa.eu/youreurope/citizens/travel/passenger-rights/rail/faq/index_en.htm) — no compensation below 60 minutes, passes and cumulative delays, single-booking vendor reimbursement plus 75%, bicycles, checked 1 January 2027.
+- EUR-Lex, [Regulation (EU) 2021/782 on rail passengers' rights and obligations](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0782) — the regulation itself, checked 1 January 2027.
+- European Commission, [EU-wide rail reimbursement and compensation claim form](https://europa.eu/youreurope/citizens/files/forms/reimbursement-compensation-railway/reimbursement-form_en.pdf) — the form referred to in the guidance, checked 1 January 2027.
