@@ -1,20 +1,27 @@
 ---
 title: "When European train tickets go on sale for 2027: Eurostar 10–11 months, Nightjet 360 days, DB 12 months, Trenitalia 12 months and TGV INOUI about 4 months — every operator's booking window and what is already on sale"
 description: "Every European railway opens sales on its own clock. In December 2026 Eurostar sells 10–11 months ahead, Deutsche Bahn up to 12 months for domestic saver fares and 6–12 months internationally, ÖBB Nightjet 360 days (other night trains 180 days), Trenitalia's Frecce 12 months and Intercity 6 months, Swiss SBB Supersaver tickets 6 months, and PKP Intercity 180 days for international trains booked in its app (60 days at ticket offices). France is different: SNCF opens TGV INOUI in announced blocks — 7 January to 2 July 2027 opened on 12 November 2026 — so August 2027 is not yet on sale. Here is the full booking-window table checked on 20 December 2026, the 2027 dates already open, the mid-December timetable cliff and what to set a reminder for."
+seo_desc: "European train tickets for 2027: Eurostar 10–11 months ahead, Nightjet 360 days, DB 12 months, SBB 6 months — and SNCF TGV INOUI only to 2 July 2027."
 slug: when-european-train-tickets-go-on-sale-2027-booking-windows-by-operator
 date: 2026-12-20
 tags: train tickets 2027, booking windows, advance tickets, Eurostar, Deutsche Bahn, ÖBB, Nightjet, Trenitalia, SNCF, TGV INOUI, SBB, PKP Intercity, Renfe, Italo
 ---
 
+## Quick Summary (TL;DR)
+
+- **There is no single European ticket-release date.** Eurostar sells **10–11 months** ahead; Deutsche Bahn domestic saver fares up to **12 months** (6–12 months internationally); ÖBB Nightjet **360 days** (EuroNight and other night trains 180 days); Trenitalia Frecce **12 months** and Intercity 6 months; Swiss SBB Supersaver tickets **6 months**; PKP Intercity international **180 days in its app** but 60 days at ticket offices.
+- **France runs on announced blocks, not a rolling window.** Re-checked on **1 January 2027**, SNCF Connect still shows TGV INOUI on sale only from **7 January to 2 July 2027** (opened 12 November 2026) and INTERCITÉS to 31 March 2027; TGV Lyria and TGV INOUI Italy/Spain from 1 April to 2 July 2027. **An August 2027 TGV INOUI ticket is not on sale yet** — the next block's opening date had not been announced on 1 January 2027.
+- **What is already open on 1 January 2027:** Eurostar, DB domestic and most DB international saver fares, ÖBB Nightjet, Trenitalia Frecce and SNCF up to 2 July 2027. SBB Supersaver sales open about six months out (so from around 1 January 2027 for the start of July), PKP international about 180 days out, and Renfe/Italo release in batches with no fixed calendar. PKP's notice updated on 30 December 2026 repeats the same windows but suspends sales on some named trains from January to March 2027. **Checked 2027-01-01.**
+
 **Europe has no single ticket-release date: each railway opens its own sales on its own clock, and in December 2026 those windows run from about 60 days (Renfe, PKP's ticket offices) to 360 days (ÖBB Nightjet) and 10–11 months (Eurostar).** On **20 December 2026**, a summer 2027 trip is already on sale for Eurostar, Deutsche Bahn's domestic saver fares, Trenitalia's high-speed Frecce trains and ÖBB Nightjet — but **not yet for SNCF's TGV INOUI beyond 2 July 2027**, and not yet for Swiss SBB, DB international fares to Austria, Italy or Hungary (6 months), PKP international or Renfe. Those open in waves between January and May 2027.
 
-This guide is checked on **20 December 2026** against the operators' own pages: Eurostar's Help Centre, Deutsche Bahn's Sparpreis and saver-fare FAQs, ÖBB's Nightjet and Sparschiene pages and its 8 September 2026 press release, Trenitalia's ticket guide, SNCF Connect's *Ticket Sales opening* page, SBB's Supersaver and fare-condition pages (plus DB's SBB page), and PKP Intercity's availability notice updated **15 December 2026**. Where an operator publishes no window (Renfe, Italo), this guide says so and labels third-party figures as such.
+This guide was re-checked on **1 January 2027** against the operators' own pages (Eurostar Help Centre, SNCF Connect's *Ticket Sales opening* page, Deutsche Bahn's Sparpreis FAQ, ÖBB's Nightjet FAQ, SBB's Supersaver page and PKP Intercity's availability notice updated 30 December 2026; Trenitalia's guide wording was re-confirmed the same day, and its page had been read on 20 December 2026): Eurostar's Help Centre, Deutsche Bahn's Sparpreis and saver-fare FAQs, ÖBB's Nightjet and Sparschiene pages and its 8 September 2026 press release, Trenitalia's ticket guide, SNCF Connect's *Ticket Sales opening* page, SBB's Supersaver and fare-condition pages (plus DB's SBB page), and PKP Intercity's availability notice updated **15 December 2026**. Where an operator publishes no window (Renfe, Italo), this guide says so and labels third-party figures as such.
 
 For what happens once tickets are on sale, see our guides to [where to buy European train tickets and the fees](/blog/where-to-buy-european-train-tickets-fees-2026/), [DB Super Sparpreis, Sparpreis and Flexpreis](/blog/db-super-sparpreis-sparpreis-flexpreis-2026/), [TGV INOUI vs OUIGO](/blog/tgv-inoui-vs-ouigo-2026/), [Frecciarossa vs Italo](/blog/frecciarossa-vs-italo-fares-2026/), [pass-holder seat reservations](/blog/high-speed-train-reservation-fees-2026/) and [UK train fares: Advance, Off-Peak and Anytime](/blog/uk-train-fares-advance-off-peak-anytime-2026/).
 
-## Booking windows by operator, December 2026
+## Booking windows by operator (re-checked 1 January 2027)
 
-| Operator / train | Sales open | What it covers | Source (checked 20 December 2026) |
+| Operator / train | Sales open | What it covers | Source (checked 1 January 2027) |
 | --- | --- | --- | --- |
 | **Eurostar** | **10–11 months** ahead | Trains to or from London, and between France, Belgium, the Netherlands and Germany | Eurostar Help Centre |
 | Eurostar connections | TGV INOUI / TGV Lyria up to **120 days**; SNCB **4–8 months**; DB ICE **90 days**; UK National Rail about **84 days**; London–Disneyland via Lille about **4 months**; SNAP up to **10 days**; Snow Train usually **July** | Connecting journeys | Eurostar Help Centre |
@@ -48,7 +55,7 @@ Eurostar's own Help Centre says tickets on its trains **to or from London, or be
 - **Snow Train:** usually goes on sale in **July**;
 - **SNAP tickets:** up to **10 days** ahead.
 
-Practical effect: for a July 2027 trip from London to Paris or Brussels, the Eurostar leg is already on sale on 20 December 2026; a connection beyond Brussels or Paris on a TGV or ICE may not open until spring 2027. If you book a through journey before the connection opens, Eurostar's page notes the return journey can be staggered — you may need to wait for the return leg's sales opening, or buy the two legs separately.
+Practical effect: for a July 2027 trip from London to Paris or Brussels, the Eurostar leg is already on sale (still, on 1 January 2027); a connection beyond Brussels or Paris on a TGV or ICE may not open until spring 2027. If you book a through journey before the connection opens, Eurostar's page notes the return journey can be staggered — you may need to wait for the return leg's sales opening, or buy the two legs separately.
 
 ## Deutsche Bahn: 12 months at home, 6 to 12 months abroad
 
@@ -75,7 +82,7 @@ Trenitalia's own guide is the most generous figure in the market: some third-par
 
 ## SNCF: announced blocks, not a rolling window
 
-SNCF Connect says that "under normal circumstances" you can buy tickets **4 months in advance**, but in practice France runs on **announced opening blocks**. As of 20 December 2026:
+SNCF Connect says that "under normal circumstances" you can buy tickets **4 months in advance**, but in practice France runs on **announced opening blocks**. As of **1 January 2027** the page was unchanged from 20 December 2026:
 
 | SNCF service | Travel dates on sale | Sales opened |
 | --- | --- | --- |
@@ -90,7 +97,7 @@ SNCF Connect says that "under normal circumstances" you can buy tickets **4 mont
 
 **Return tickets are staggered:** SNCF warns that the return journey opens separately from the outbound one, so either wait for the return's opening or book the two legs separately.
 
-That means an **August 2027** TGV INOUI trip is **not on sale on 20 December 2026** — the current block ends on 2 July 2027. The next block opening date is not listed yet; check SNCF Connect's sales-opening page and set a reminder. OUIGO high-speed has the same 2 July 2027 limit today; OUIGO Train Classique is simply 60 days out.
+That means an **August 2027** TGV INOUI trip is **still not on sale on 1 January 2027** — the current block ends on 2 July 2027 and SNCF Connect has not yet listed the date the next block opens. Check SNCF Connect's sales-opening page and set a reminder; in recent years the next block has been announced a few weeks before it opens. OUIGO high-speed has the same 2 July 2027 limit today; OUIGO Train Classique is simply 60 days out.
 
 ## Switzerland (SBB) and Poland (PKP Intercity)
 
@@ -110,9 +117,9 @@ That means an **August 2027** TGV INOUI trip is **not on sale on 20 December 202
 | 29 August – 23 October 2027 | **30 July 2027** |
 | 24 October – 11 December 2027 | **24 September 2027** |
 
-PKP's older e-IC FAQ (updated 27 April 2026) still says EIP/EIC tickets can be bought **up to 120 days** ahead; the 15 December 2026 availability notice is the newer and more specific statement, so use the calendar above and check the date in the app.
+PKP's older e-IC FAQ (updated 27 April 2026) still says EIP/EIC tickets can be bought **up to 120 days** ahead; the 15 December 2026 availability notice is the newer and more specific statement, so use the calendar above and check the date in the app. The notice was updated again on **30 December 2026** with the same windows, plus a list of trains whose sales are suspended on dates from January to March 2027 — among them IC Sudety services from 18 January 2027, IC Banach from 28 January 2027 and the Chopin Warsaw–Munich from 7 February 2027 — so check your specific train in the app.
 
-## What is already on sale on 20 December 2026
+## What is already on sale on 1 January 2027
 
 Use this table to see whether your 2027 date is open today. "Open" means within the operator's stated window; actual loading can lag by days around the timetable change.
 
@@ -141,7 +148,7 @@ European railways switch timetables on the second Sunday of December — **13 De
 - **Trenitalia:** Trenitalia's guide says **12 months** for Frecce and 6 months for Intercity; DB's help page says 6 months for Trenitalia; Rail Europe's trade page (updated 19 October 2026) said 9. Older secondary pages lag. Use Trenitalia's own page.
 - **SBB:** SNCF Connect and DB both say SBB opens up to 6 months ahead; SBB's Supersaver page says **six months**. Match.
 - **Eurostar:** the main route is **10–11 months**, but the Help Centre itself gives different clocks for connections (120 days for TGV INOUI/Lyria, 90 days for DB ICE, 84 days for UK National Rail).
-- **France:** "4 months" is SNCF's normal rule, but the real dates are the **announced blocks** (TGV INOUI to 2 July 2027 only, as of 20 December 2026).
+- **France:** "4 months" is SNCF's normal rule, but the real dates are the **announced blocks** (TGV INOUI to 2 July 2027 only, as of 1 January 2027).
 - **Poland:** the current availability notice (15 December 2026) supersedes the older 120-day FAQ for EIC/EIP and lists a fixed 2027 calendar.
 - **Trenitalia fare cutoffs:** Trenitalia's English fare page says Super Economy tickets can be bought up to midnight on the sixth day before departure and Economy up to midnight on the second day before; a November 2026 third-party guide said nine days. The exact cutoff is best confirmed at checkout.
 
@@ -155,13 +162,39 @@ European railways switch timetables on the second Sunday of December — **13 De
 6. **Buy from the operator** where possible: the booking fee comparison is in [where to buy European train tickets](/blog/where-to-buy-european-train-tickets-fees-2026/).
 7. **Check the date in the operator's own app** before paying — sales can slip around the June and December timetable changes.
 
+## Frequently Asked Questions
+
+### When do European train tickets go on sale for 2027?
+
+Each operator sets its own window: Eurostar **10–11 months** ahead, Deutsche Bahn domestic saver fares up to **12 months**, ÖBB Nightjet **360 days**, Trenitalia Frecce **12 months**, SBB Supersaver tickets **6 months**, PKP Intercity international **180 days** in its app (60 at ticket offices). SNCF is the exception: TGV INOUI opens in announced blocks — on 1 January 2027 the open block ran to **2 July 2027**.
+
+### Can I book an August 2027 TGV or Eurostar ticket on 1 January 2027?
+
+The **Eurostar** leg is on sale (10–11 months ahead). A **TGV INOUI** ticket is not: SNCF Connect still lists TGV INOUI only to **2 July 2027**, with the next block's opening date not yet announced. Set a reminder on SNCF Connect's sales-opening page and book on opening day for summer travel.
+
+### How far in advance can I book Deutsche Bahn and ÖBB tickets?
+
+Deutsche Bahn's Sparpreis and Super Sparpreis tickets can be booked **up to 12 months ahead** within the June and December timetable periods; international saver fares are 12 months for Belgium, Luxembourg, the Netherlands and Switzerland and about 6 months for countries such as Denmark, Italy, Austria, Poland and Hungary. ÖBB Nightjet tickets go on sale **360 days** ahead, EuroNight and other night trains 180 days, and other ÖBB tickets 180 days (Sparschiene up to 6 months).
+
+### Which European train tickets are already on sale on 1 January 2027?
+
+Eurostar; Deutsche Bahn domestic saver fares and most international saver fares; ÖBB Nightjet; Trenitalia Frecce; SNCF TGV INOUI and INTERCITÉS up to 2 July 2027 (INTERCITÉS to 31 March 2027); SBB Supersaver tickets for dates within six months; PKP Intercity international trains about 180 days ahead in its app. Renfe and Italo publish no fixed calendar and release tickets in batches.
+
+### What is the cheapest way to book a summer 2027 trip from London?
+
+Book the long-window trains first — **Eurostar** (10–11 months), **DB domestic** (12 months), **Trenitalia Frecce** (12 months) and **ÖBB Nightjet** (360 days) — because their cheapest fares appear first and sell out on peak dates. Remember that connections open on a separate, shorter clock: TGV INOUI/Lyria about 120 days, DB ICE 90 days, UK National Rail about 84 days.
+
+### Why does my date show no trains at all?
+
+Either it is beyond the operator's sales window or it falls after the mid-December timetable change (13 December 2026 for the 2027 timetable) and the timetable has not loaded yet — that is not a cancellation. For France, check whether your date is beyond the current block; for Switzerland and PKP, count back six months.
+
 ## Sources
 
-- Eurostar Help Centre, [How far in advance can I book Eurostar tickets?](https://help.eurostar.com/faq/us-en/question/How-far-in-advance-can-I-book-Eurostar-tickets) — 10–11 months on London and France/Belgium/Netherlands/Germany routes; TGV INOUI/Lyria up to 120 days; SNCB 4–8 months; DB ICE 90 days; UK National Rail about 84 days; London–Disneyland via Lille about 4 months; SNAP up to 10 days; Snow Train in July; checked 20 December 2026.
-- Deutsche Bahn, [Wie lange im Voraus kann ich den (Super) Sparpreis kaufen?](https://www.bahn.de/faq/vorverkauf-sparpreis) and [Buy affordable rail tickets: saver fares](https://int.bahn.de/en/offers/saver-fare-flexible-fare/saver-fare) — up to 12 months within the June and December timetable changes; [How far in advance can I buy the (super) saver fare Europe ticket?](https://int.bahn.de/en/faq/saver-fare-europe-advance-purchase) — 12 months for Belgium, Luxembourg, the Netherlands, Switzerland; 6 months for Denmark, Italy, Croatia, Austria, Poland, Sweden, Slovakia, Slovenia, Czechia, Hungary; France 6 months; [Sparpreis page](https://www.bahn.de/angebot/sparpreis-flexpreis/sparpreis) — €21.99/€29.99 and 12 months; checked 20 December 2026.
-- ÖBB, [Nightjet: Vorverkauf für Fahrplanjahr 2027 startet](https://presse-oebb.at/news-oebb-nightjet-vorverkauf-fuer-fahrplanjahr-2027-startet?id=247335&l=deutsch&menueid=27022) (8 September 2026) — Nightjet 360 days, other ÖBB tickets 180 days; [Nightjet booking FAQ](https://www.nightjet.com/en/buchung/faq/buchung-im-nightjet) — Nightjet 360 days, EuroNight 180 days; [ÖBB Sparschiene](https://www.oebb.at/en/tickets-kundenkarten/oesterreich-europa/sparschiene) — Sparschiene up to 6 months, Nightjet 360 days, EuroNight 180 days; checked 20 December 2026.
-- Trenitalia, [Come puoi acquistare, utilizzare e modificare il tuo biglietto](https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/acquisto-utilizzoemodificabigliettonazionale.html) — Frecce from 12 months, Intercity and Intercity Notte from 6 months, shorter around timetable changes; [Info Tariffe LeFrecce](https://www.trenitalia.com/en/html/trenitalia/Info_Tariffe_en_LeFrecce.html) — Super Economy and Economy purchase deadlines; checked 20 December 2026.
-- SNCF Connect, [Ticket Sales opening](https://www.sncf-connect.com/en-en/help/ticket-sales-opening) — 4 months normally; TGV INOUI 7 Jan–2 Jul 2027 and INTERCITÉS 7 Jan–31 Mar 2027 opened 12 Nov 2026; TGV Lyria/INOUI Italy and Spain 1 Apr–2 Jul 2027 opened 12 Nov 2026; OUIGO high-speed and Paris–Brussels 13 Dec 2026–2 Jul 2027 opened 30 Sep 2026; OUIGO Train Classique 60 days; TER 3–5 months; DB/CFF 6 months; DB 12 months/6 months; staggered returns; checked 20 December 2026.
-- SBB, [Supersaver Tickets](https://www.sbb.ch/en/offers/supersaver-ticket) and [Find the convenient saver offer](https://www.sbb.ch/en/offers/find-saver-offers) — Supersaver and Saver Day Passes up to 6 months; [Fare regulations and conditions](https://www.sbb.ch/en/offers/conditions) — Nightjet 360 days, EuroNight 180 days; DB, [How far in advance can I book SBB tickets?](https://int.bahn.de/en/faq/international-rail-companies-sbb-advance-booking) — six months; checked 20 December 2026.
-- PKP Intercity, [Zmiany w dostępności sprzedaży biletów na pociągi](https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/bilet/zmiany-w-dostepnosci-pociagow.html) (updated 15 December 2026) — international 180 days in app/e-IC 2.0 vs 60 days at ticket offices, country list, Ukraine 20 days, domestic TLK/IC 30 days, EIC/EIP timetable-period dates; [Najczęściej zadawane pytania e-IC](https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/internet/najczesciej-zadawane-pytania-e-ic.html) (updated 27 April 2026) — older 120-day EIC/EIP statement; checked 20 December 2026.
+- Eurostar Help Centre, [How far in advance can I book Eurostar tickets?](https://help.eurostar.com/faq/us-en/question/How-far-in-advance-can-I-book-Eurostar-tickets) — 10–11 months on London and France/Belgium/Netherlands/Germany routes; TGV INOUI/Lyria up to 120 days; SNCB 4–8 months; DB ICE 90 days; UK National Rail about 84 days; London–Disneyland via Lille about 4 months; SNAP up to 10 days; Snow Train in July; checked 1 January 2027.
+- Deutsche Bahn, [Wie lange im Voraus kann ich den (Super) Sparpreis kaufen?](https://www.bahn.de/faq/vorverkauf-sparpreis) and [Buy affordable rail tickets: saver fares](https://int.bahn.de/en/offers/saver-fare-flexible-fare/saver-fare) — up to 12 months within the June and December timetable changes; [How far in advance can I buy the (super) saver fare Europe ticket?](https://int.bahn.de/en/faq/saver-fare-europe-advance-purchase) — 12 months for Belgium, Luxembourg, the Netherlands, Switzerland; 6 months for Denmark, Italy, Croatia, Austria, Poland, Sweden, Slovakia, Slovenia, Czechia, Hungary; France 6 months; [Sparpreis page](https://www.bahn.de/angebot/sparpreis-flexpreis/sparpreis) — €21.99/€29.99 and 12 months; checked 1 January 2027.
+- ÖBB, [Nightjet: Vorverkauf für Fahrplanjahr 2027 startet](https://presse-oebb.at/news-oebb-nightjet-vorverkauf-fuer-fahrplanjahr-2027-startet?id=247335&l=deutsch&menueid=27022) (8 September 2026) — Nightjet 360 days, other ÖBB tickets 180 days; [Nightjet booking FAQ](https://www.nightjet.com/en/buchung/faq/buchung-im-nightjet) — Nightjet 360 days, EuroNight 180 days; [ÖBB Sparschiene](https://www.oebb.at/en/tickets-kundenkarten/oesterreich-europa/sparschiene) — Sparschiene up to 6 months, Nightjet 360 days, EuroNight 180 days; checked 1 January 2027.
+- Trenitalia, [Come puoi acquistare, utilizzare e modificare il tuo biglietto](https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/acquisto-utilizzoemodificabigliettonazionale.html) — Frecce from 12 months, Intercity and Intercity Notte from 6 months, shorter around timetable changes; [Info Tariffe LeFrecce](https://www.trenitalia.com/en/html/trenitalia/Info_Tariffe_en_LeFrecce.html) — Super Economy and Economy purchase deadlines; checked 20 December 2026; guide wording re-confirmed 1 January 2027.
+- SNCF Connect, [Ticket Sales opening](https://www.sncf-connect.com/en-en/help/ticket-sales-opening) — 4 months normally; TGV INOUI 7 Jan–2 Jul 2027 and INTERCITÉS 7 Jan–31 Mar 2027 opened 12 Nov 2026; TGV Lyria/INOUI Italy and Spain 1 Apr–2 Jul 2027 opened 12 Nov 2026; OUIGO high-speed and Paris–Brussels 13 Dec 2026–2 Jul 2027 opened 30 Sep 2026; OUIGO Train Classique 60 days; TER 3–5 months; DB/CFF 6 months; DB 12 months/6 months; staggered returns; checked 1 January 2027.
+- SBB, [Supersaver Tickets](https://www.sbb.ch/en/offers/supersaver-ticket) and [Find the convenient saver offer](https://www.sbb.ch/en/offers/find-saver-offers) — Supersaver and Saver Day Passes up to 6 months; [Fare regulations and conditions](https://www.sbb.ch/en/offers/conditions) — Nightjet 360 days, EuroNight 180 days; DB, [How far in advance can I book SBB tickets?](https://int.bahn.de/en/faq/international-rail-companies-sbb-advance-booking) — six months; checked 1 January 2027.
+- PKP Intercity, [Zmiany w dostępności sprzedaży biletów na pociągi](https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/bilet/zmiany-w-dostepnosci-pociagow.html) (updated 15 December 2026) — international 180 days in app/e-IC 2.0 vs 60 days at ticket offices, country list, Ukraine 20 days, domestic TLK/IC 30 days, EIC/EIP timetable-period dates; [Najczęściej zadawane pytania e-IC](https://www.intercity.pl/pl/site/dla-pasazera/kup-bilet/internet/najczesciej-zadawane-pytania-e-ic.html) (updated 27 April 2026) — older 120-day EIC/EIP statement; checked 1 January 2027.
 - Secondary: time-to-travel.org, [When Do Train Tickets Go on Sale in Europe?](https://time-to-travel.org/guides/when-to-book-train-tickets-europe/) (2 December 2026) and artofthetravel.com, [European Train Booking Windows Calendar](https://artofthetravel.com/posts/european-train-booking-windows/) (18 December 2026) — cross-checks and Renfe/Italo ranges; Trainline, [Renfe](https://www.thetrainline.com/en-us/train-companies/renfe) — AVE around 90 days, other services around 60 days; tripmo.me, [Italo](https://tripmo.me/when-to-book/italo-trains) — official FAQ 180-day ticket validity and rolling releases; checked 20 December 2026.
