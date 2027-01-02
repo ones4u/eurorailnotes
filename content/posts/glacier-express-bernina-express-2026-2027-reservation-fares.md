@@ -1,6 +1,8 @@
 ---
 title: "Glacier Express and Bernina Express in 2026–27: a CHF 54 or CHF 32–44 reservation on top of the ticket — the full fare tables, the rail passes and the 93-day rule"
 description: "Both Swiss panoramic trains require a compulsory seat reservation that no rail pass covers. On the Glacier Express the reservation is CHF 54 in first or second class for any distance (CHF 590 in Excellence Class), on top of a Zermatt–St. Moritz ticket of CHF 166 in second class or CHF 284 in first. On the Bernina Express the reservation is CHF 32 from St. Moritz to Tirano all year and CHF 40 or CHF 44 from Chur, on top of a CHF 69 second-class ticket. Here are the 2026–27 fare tables, what a Half Fare Card or Swiss Travel Pass leaves you to pay, the booking windows, and the autumn 2027 line closure."
+seo_title: "Glacier Express and Bernina Express 2027 reservation fees"
+seo_desc: "Glacier Express reservation CHF 54 (Excellence CHF 590) plus a CHF 166 ticket; Bernina Express CHF 32–44 plus CHF 69 — no pass covers the reservation."
 slug: glacier-express-bernina-express-2026-2027-reservation-fares
 date: 2026-12-19
 tags: Switzerland, Glacier Express, Bernina Express, train reservations, 2026-27
@@ -13,7 +15,13 @@ For the **2026–27 timetable** (13 December 2026 to 11 December 2027) the numbe
 - **Glacier Express**: seat reservation **CHF 54** in first or second class for any distance; **CHF 590** in Excellence Class. A full Zermatt–St. Moritz second-class ticket is **CHF 166**, so the whole journey comes to **CHF 220** (first class: CHF 284 + CHF 54 = CHF 338).
 - **Bernina Express**: seat reservation **CHF 32** on the short route St. Moritz–Tirano all year, and **CHF 40** (low season) or **CHF 44** (24 April–3 October 2027) on the long route Chur–Tirano. The Chur–Tirano second-class ticket is **CHF 69**, so the high-season total is **CHF 113**.
 
-Everything below was checked on **19 December 2026** against Glacier Express AG's official prices and Excellence Class pages and FAQ, the Rhaetian Railway (RhB) *Bernina Express* 2027 timetable and fares brochure valid 13 December 2026–11 December 2027, RhB's FAQ and Bernina Line reservation pages, and RhB's 2027 sales manual.
+Everything below was checked on **19 December 2026** against Glacier Express AG's official prices and Excellence Class pages and FAQ, the Rhaetian Railway (RhB) *Bernina Express* 2027 timetable and fares brochure valid 13 December 2026–11 December 2027, RhB's FAQ and Bernina Line reservation pages, and RhB's 2027 sales manual — and re-checked on **2 January 2027**, when the Glacier Express price page still showed the same CHF 54 reservation, CHF 590 Excellence Class, CHF 166/CHF 284 tickets and CHF 220 total, and RhB's pages still showed the same timetable period and the 4 October–26 November 2027 Alp Grüm–Tirano closure. **Checked 2027-01-02.**
+
+## Quick Summary (TL;DR)
+
+- **Both trains need a compulsory seat reservation that no rail pass covers, charged per person per train in full — even for children. Glacier Express: CHF 54 in first or second class for any distance (CHF 590 in Excellence Class), bookable 93 days ahead. Bernina Express: CHF 32 St. Moritz–Tirano all year; CHF 40 (low season) or CHF 44 (24 April–3 October 2027) from Chur, bookable for the whole timetable period.**
+- **Add the ticket: Zermatt–St. Moritz is CHF 166 second class or CHF 284 first, so the full Glacier Express journey is CHF 220 (or CHF 874 with Excellence Class); Chur–Tirano is CHF 69 second class, so the peak-season Bernina Express is CHF 113.** A Half Fare Travelcard halves the ticket (Glacier CHF 137, Bernina CHF 78.50), but a Swiss Travel Pass, Eurail, Interrail or GA travel card covers only the ticket — you still pay CHF 54, CHF 40–44 or CHF 32 for the seat.
+- **Plan around three 2027 dates: no Excellence Class 17 April–2 May 2027; no individual Bernina line seat reservations in April 2027; and no trains at all between Alp Grüm and Tirano from 4 October to 26 November 2027.** RhB's online shop was still unavailable on 19 December 2026 after a security incident — Bernina Express bookings can be made through sbb.ch or the SBB app, and the Glacier Express through glacierexpress.ch. **Checked 2027-01-02.**
 
 ## The reservation fees at a glance
 
@@ -165,6 +173,10 @@ The Glacier Express sells its own tickets and reservations on **glacierexpress.c
 
 Glacier Express recommends **one extra piece of luggage in addition to hand luggage**. **Ski luggage, golf bags, oversized luggage, bicycles and electric scooters are not transported** on the Glacier Express. For more luggage, the operator points to a luggage service (Jaisli Mobility Service for individuals, delivery guaranteed by 6pm on the day of travel if booked by 5pm the day before; SBB Transport-Service for groups of 10 or more).
 
+## Where these trains fit into a longer Swiss trip
+
+Both panoramic trains sit on top of the ordinary Swiss network, and whether a pass pays depends on the rest of the trip: our [Swiss Travel Pass vs Half Fare Card guide](/blog/swiss-travel-pass-vs-half-fare-card-2026/) works through the break-even, and the [Swiss regional passes guide](/blog/swiss-regional-passes-2026-2027-berner-oberland-jungfrau-lucerne-zermatt-peak/) covers the Berner Oberland, Jungfrau, Lucerne and Zermatt peak passes. For the wider picture see [Europe rail discount cards](/blog/europe-rail-discount-cards-2026/) and the [Eurail/Global Pass guide](/blog/eurail-renamed-global-pass-2026/); for when tickets open, [when European train tickets go on sale in 2027](/blog/when-european-train-tickets-go-on-sale-2027-booking-windows-by-operator/); and for a winter trip on the same lines, [ski resorts by train](/blog/ski-resorts-by-train-winter-2026-27-eurostar-snow-ouigo-nightjet-alps/).
+
 ## What to do next
 
 1. **Decide which direction and class** — Zermatt–St. Moritz second class is CHF 220 with the reservation; Excellence Class is CHF 874 for the whole route.
@@ -174,13 +186,39 @@ Glacier Express recommends **one extra piece of luggage in addition to hand lugg
 5. **Avoid the April 2027 Bernina reservations and the October–November 2027 closure** — or check berninaexpress.ch for replacement arrangements.
 6. **If you want both trains**, do Glacier Express Zermatt–St. Moritz (CHF 220 with reservation) then Bernina Express St. Moritz–Tirano (CHF 67) — CHF 287 in second class in peak season, or CHF 86 in reservations only with a pass.
 
-## Sources
+## Frequently Asked Questions
 
-- Glacier Express AG, [Prices — seat reservations and tickets](https://glacierexpress.ch/en/price) — Zermatt–St. Moritz seat reservation CHF 54 (available from 93 days before travel), ticket up to CHF 166 (2nd class) and CHF 284 (1st class), total CHF 220; Excellence Class reservation CHF 590; section ticket table; groups of 10+; luggage restrictions and luggage service; valid travel cards list; children under 6 free, 6–16 half fare, reservation payable by all; Saver Day Pass accepted with separate reservation; tickets up to 6 months, reservations 93 days, Excellence for the whole timetable period; checked 19 December 2026.
-- Glacier Express AG, [Excellence Class](https://glacierexpress.ch/en/excellence-class) — CHF 590 reservation plus a valid 1st class ticket for St. Moritz–Zermatt or Zermatt–St. Moritz; five-course menu, wine, Glacier Bar, concierge, guaranteed window seat, platform check-in, luggage transport, tablet; departure times; not running 17 April–2 May 2027; checked 19 December 2026.
-- Glacier Express AG, [FAQ](https://glacierexpress.ch/en/faq) — compulsory seat reservation and ticket as two steps, booking windows, meal pre-ordering, class differences, Excellence Class five-course menu included, checked 19 December 2026.
-- Rhaetian Railway (RhB), [Bernina Express timetable and fares brochure 2027 (PDF)](https://assets.eu.ctfassets.net/h76myjvzsgnd/4TGinBBONyk82rYe3p9Iu9/c79a0ef87e3d9b6751278d03464ca490/261008_BEX_Europa-Zentral_DE-EN-IT-FR_2026_web.pdf), valid 13 December 2026–11 December 2027 — fares Chur–Tirano CHF 69/138 (2nd) and CHF 118/226 (1st), Chur–Poschiavo, St. Moritz–Tirano, St. Moritz–Poschiavo, Tirano–Lugano bus CHF 41/82; reservations CHF 32 short route, CHF 40 low season, CHF 44 peak season, bus CHF 16/18; children under 6 free, 6–16 half fare, reservation in full for all; Alp Grüm–Tirano closure 4 October–26 November 2027; Pullman Class; checked 19 December 2026.
-- RhB, [Sales Manual Rhaetian Railway/Bernina Express 2027 (PDF)](https://downloads.eu.ctfassets.net/h76myjvzsgnd/2Q1cd6ps4UoqOFCbzquA0B/ea789072eaeb5146fa49d8fe05ab4078/261008_vhb_rhb_2026_EN_A4_WEB.pdf), status 09.2026 — through fares Chur–Tirano–Lugano CHF 112/161, St. Moritz–Tirano–Lugano CHF 78/103; reservation surcharges apply to the train used regardless of route; long-route low season listed for BEX 951/952; Cavaglia–Tirano closure 4 October–25 November 2027; Pullman Class; checked 19 December 2026.
-- RhB, [FAQ](https://www.rhb.ch/en/service/faq/) — reservations for the Bernina Express for the entire timetable period; Glacier Express 1st/2nd class 93 days in advance, Excellence entire timetable period; timetable activated mid to late October; tickets 6 months in advance; online seat reservations cannot be changed or cancelled; checked 19 December 2026.
-- RhB, [Bernina Express page](https://www.rhb.ch/en/panoramic-journeys/bernina-express/) — security incident on the RhB booking platform and the notice that Bernina Express reservations and tickets can be booked via sbb.ch or the SBB Mobile app; timetables; checked 19 December 2026.
-- RhB, [Seat reservations on the Bernina Line](https://www.rhb.ch/en/tickets/bernina-line-reservations/) — regional trains have optional seat reservations at CHF 5 per person regardless of class; not the Bernina Express; April 2027 individual reservations unavailable; checked 19 December 2026.
+### How much is the Glacier Express seat reservation?
+
+**CHF 54** per person in first or second class for any distance, in the 2026–27 timetable (13 December 2026–11 December 2027). **Excellence Class is CHF 590** per person and requires a first-class ticket. The reservation is compulsory, is not covered by any rail pass, and is charged in full even for children.
+
+### How much is the Bernina Express reservation?
+
+**CHF 32** on the short route St. Moritz–Tirano all year, and **CHF 40** (low season) or **CHF 44** (high season, 24 April–3 October 2027) on the long route Chur–Tirano. The Bernina Express Bus between Tirano and Lugano adds CHF 16 low season or CHF 18 peak season. Ordinary regional trains on the Bernina line have an optional seat reservation of CHF 5.
+
+### Does a Swiss Travel Pass or Eurail cover the reservation?
+
+No. Passes — Swiss Travel Pass, Eurail, Interrail, GA travel card, Half Fare Travelcard, Saver Day Pass — cover the ticket, never the reservation. With a pass you still pay **CHF 54** on the Glacier Express and **CHF 40–44** or **CHF 32** on the Bernina Express. A Half Fare Travelcard also halves the ticket: Glacier Express whole route CHF 83 + CHF 54 = CHF 137; Bernina Express Chur–Tirano CHF 34.50 + CHF 44 = CHF 78.50.
+
+### What does the whole Glacier Express journey cost?
+
+**CHF 220** in second class (CHF 166 ticket + CHF 54 reservation) or **CHF 338** in first class (CHF 284 + CHF 54) for Zermatt–St. Moritz. With Excellence Class it is CHF 284 for the first-class ticket plus CHF 590 reservation = **CHF 874**. A shorter section is cheaper on the ticket but the reservation stays CHF 54.
+
+### When can I book seats on the Glacier Express and Bernina Express?
+
+Glacier Express tickets go on sale up to **6 months** before travel and 1st/2nd class seat reservations **93 days** before (Excellence Class for the whole timetable period). Bernina Express tickets up to 6 months ahead and reservations for the **entire timetable period**; online connections for the new timetable usually appear between mid and late October. Online seat reservations cannot normally be changed or cancelled.
+
+### Are there closures on the Bernina line in 2027?
+
+Yes. **No trains run between Alp Grüm and Tirano from 4 October to 26 November 2027** in either direction because of engineering works, with replacement services and a revised timetable on berninaexpress.ch. Individual seat reservations on Bernina line regional trains are also not available for trains in April 2027, and the Glacier Express Excellence Class does not run 17 April–2 May 2027.
+
+## Sources (all checked 2027-01-02)
+
+- Glacier Express AG, [Prices — seat reservations and tickets](https://glacierexpress.ch/en/price) — Zermatt–St. Moritz seat reservation CHF 54 (available from 93 days before travel), ticket up to CHF 166 (2nd class) and CHF 284 (1st class), total CHF 220; Excellence Class reservation CHF 590; section ticket table; groups of 10+; luggage restrictions and luggage service; valid travel cards list; children under 6 free, 6–16 half fare, reservation payable by all; Saver Day Pass accepted with separate reservation; tickets up to 6 months, reservations 93 days, Excellence for the whole timetable period; checked 19 December 2026, re-checked 2 January 2027.
+- Glacier Express AG, [Excellence Class](https://glacierexpress.ch/en/excellence-class) — CHF 590 reservation plus a valid 1st class ticket for St. Moritz–Zermatt or Zermatt–St. Moritz; five-course menu, wine, Glacier Bar, concierge, guaranteed window seat, platform check-in, luggage transport, tablet; departure times; not running 17 April–2 May 2027; checked 19 December 2026, re-checked 2 January 2027.
+- Glacier Express AG, [FAQ](https://glacierexpress.ch/en/faq) — compulsory seat reservation and ticket as two steps, booking windows, meal pre-ordering, class differences, Excellence Class five-course menu included, checked 19 December 2026, re-checked 2 January 2027.
+- Rhaetian Railway (RhB), [Bernina Express timetable and fares brochure 2027 (PDF)](https://assets.eu.ctfassets.net/h76myjvzsgnd/4TGinBBONyk82rYe3p9Iu9/c79a0ef87e3d9b6751278d03464ca490/261008_BEX_Europa-Zentral_DE-EN-IT-FR_2026_web.pdf), valid 13 December 2026–11 December 2027 — fares Chur–Tirano CHF 69/138 (2nd) and CHF 118/226 (1st), Chur–Poschiavo, St. Moritz–Tirano, St. Moritz–Poschiavo, Tirano–Lugano bus CHF 41/82; reservations CHF 32 short route, CHF 40 low season, CHF 44 peak season, bus CHF 16/18; children under 6 free, 6–16 half fare, reservation in full for all; Alp Grüm–Tirano closure 4 October–26 November 2027; Pullman Class; checked 19 December 2026, re-checked 2 January 2027.
+- RhB, [Sales Manual Rhaetian Railway/Bernina Express 2027 (PDF)](https://downloads.eu.ctfassets.net/h76myjvzsgnd/2Q1cd6ps4UoqOFCbzquA0B/ea789072eaeb5146fa49d8fe05ab4078/261008_vhb_rhb_2026_EN_A4_WEB.pdf), status 09.2026 — through fares Chur–Tirano–Lugano CHF 112/161, St. Moritz–Tirano–Lugano CHF 78/103; reservation surcharges apply to the train used regardless of route; long-route low season listed for BEX 951/952; Cavaglia–Tirano closure 4 October–25 November 2027; Pullman Class; checked 19 December 2026, re-checked 2 January 2027.
+- RhB, [FAQ](https://www.rhb.ch/en/service/faq/) — reservations for the Bernina Express for the entire timetable period; Glacier Express 1st/2nd class 93 days in advance, Excellence entire timetable period; timetable activated mid to late October; tickets 6 months in advance; online seat reservations cannot be changed or cancelled; checked 19 December 2026, re-checked 2 January 2027.
+- RhB, [Bernina Express page](https://www.rhb.ch/en/panoramic-journeys/bernina-express/) — security incident on the RhB booking platform and the notice that Bernina Express reservations and tickets can be booked via sbb.ch or the SBB Mobile app; timetables; checked 19 December 2026, re-checked 2 January 2027.
+- RhB, [Seat reservations on the Bernina Line](https://www.rhb.ch/en/tickets/bernina-line-reservations/) — regional trains have optional seat reservations at CHF 5 per person regardless of class; not the Bernina Express; April 2027 individual reservations unavailable; checked 19 December 2026, re-checked 2 January 2027.
